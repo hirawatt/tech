@@ -308,7 +308,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     row.innerHTML = data.logos.map(filename => {
                         // Alt text from filename
                         const alt = filename.replace(/[-_]/g, ' ').replace(/\.[a-zA-Z0-9]+$/, '').replace(/\b\w/g, l => l.toUpperCase());
-                        return `<img src="/assets/images/client-logos/${filename}" alt="${alt}" class="h-16 w-auto object-contain mx-6" loading="lazy">`;
+                        return `<img src="/assets/images/client-logos/${filename}" alt="${alt}" class="h-16 w-auto object-contain mx-6" width="100" height="64" loading="lazy">`;
                     }).join('');
                     // Duplicate for seamless scroll
                     row.innerHTML += row.innerHTML;
@@ -331,7 +331,7 @@ document.addEventListener('DOMContentLoaded', function () {
                                  role="button"
                                  aria-labelledby="project-title-${project.id}">
                             <div class="h-64 overflow-hidden">
-                                <img src="${project.image}" alt="${project.alt}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" />
+                                <img src="${project.image}" alt="${project.alt}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" width="400" height="256" loading="lazy" />
                             </div>
                             <div class="p-6">
                                 <div class="flex items-center justify-between mb-2">
