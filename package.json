@@ -22,10 +22,10 @@
   },
   "homepage": "https://github.com/hirawatt/tech#readme",
   "devDependencies": {
-    "@tailwindcss/cli": "^4.2.4",
+    "@tailwindcss/cli": "^4.3.1",
     "autoprefixer": "^10.5.0",
-    "postcss": "^8.5.12",
-    "tailwindcss": "^4.2.4"
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.1"
   },
   "dependencies": {
     "cheerio": "^1.2.0"
