@@ -1,6 +1,6 @@
 # Product Overview
 
-HirawatTech is a cutting-edge technology agency from India specializing in transforming D2C (Direct-to-Consumer) brands through innovative solutions.
+HTECH is a cutting-edge technology agency from India specializing in transforming D2C (Direct-to-Consumer) brands through innovative solutions.
 
 ## Core Services
 - **D2C Platform Development**: Custom Shopify & WooCommerce solutions with mobile-first design

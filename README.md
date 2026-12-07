@@ -1,4 +1,4 @@
-# All Services - HirawatTech
+# All Services - HTECH
 
 ## UI Changelog
 

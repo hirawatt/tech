@@ -1,6 +1,6 @@
 // Project Configuration
 window.projectConfig = {
-    name: 'HirawatTech',
+    name: 'HTECH',
     settings: {
         colors: { primary: '#2563EB', secondary: '#1E40AF' },
         fonts: { primary: 'Alata', secondary: 'Alata' }

@@ -1,8 +1,8 @@
-# HirawatTech Codebase Guidelines for AI Agents
+# HTECH Codebase Guidelines for AI Agents
 
 ## Project Architecture
 
-**HirawatTech** is a static marketing website for an Indian technology agency. The site is a **progressive web app (PWA)** with no build process—HTML/CSS/JS served directly from the root and `/assets/` directories.
+**HTECH** is a static marketing website for an Indian technology agency. The site is a **progressive web app (PWA)** with no build process—HTML/CSS/JS served directly from the root and `/assets/` directories.
 
 ### Key Architectural Decisions
 - **Static-first approach**: All content is pre-rendered HTML with dynamic data loaded from JSON files via JavaScript

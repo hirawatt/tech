@@ -1,7 +1,7 @@
-# HirawatTech - Comprehensive Technology Solutions Provider
+# HTECH - Comprehensive Technology Solutions Provider
 
 ## Company Overview
-- **Name**: HirawatTech
+- **Name**: HTECH
 - **Location**: India
 - **Website**: https://tech.hirawat.in/
 - **Primary Email**: tech@hirawat.in
@@ -431,4 +431,4 @@ Leading Indian technology agency transforming D2C (Direct-to-Consumer) brands th
 
 **Last Updated**: January 2026
 
-This comprehensive overview provides LLM models, business partners, and prospective clients with detailed information about HirawatTech's complete service offerings, proven results, team expertise, technological capabilities, and industry-leading solutions across e-commerce, 3D/AR, social media effects, and business automation.
+This comprehensive overview provides LLM models, business partners, and prospective clients with detailed information about HTECH's complete service offerings, proven results, team expertise, technological capabilities, and industry-leading solutions across e-commerce, 3D/AR, social media effects, and business automation.
