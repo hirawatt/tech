@@ -1,0 +1,782 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#ffffff" name="theme-color" />
+    <title>
+      YouTube Banner Safe Areas: Lessons from the TryAR Labs Channel | HTECH
+    </title>
+    <meta
+      content="Exact YouTube banner safe areas, a reproducible HTML-to-image workflow, watermark settings and profile fields that make a channel look finished."
+      name="description"
+    />
+    <meta
+      content="YouTube channel banner size, YouTube banner safe area, YouTube watermark size, channel branding, HTECH"
+      name="keywords"
+    />
+    <link
+      href="https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/"
+      rel="canonical"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      content="YouTube Banner Safe Areas: Lessons from the TryAR Labs Channel"
+      property="og:title"
+    />
+    <meta
+      content="Exact YouTube banner safe areas, a reproducible HTML-to-image workflow, watermark settings and profile fields that make a channel look finished."
+      property="og:description"
+    />
+    <meta
+      content="https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp"
+      property="og:image"
+    />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta
+      content="https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/"
+      property="og:url"
+    />
+    <meta content="article" property="og:type" />
+    <meta content="en_IN" property="og:locale" />
+    <meta content="HTECH" property="og:site_name" />
+    <meta content="2026-12-19" property="article:published_time" />
+    <meta content="HTECH" property="article:author" />
+    <meta content="Brand systems" property="article:section" />
+
+    <!-- Twitter -->
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="@HirawatTech" name="twitter:site" />
+    <meta
+      content="YouTube Banner Safe Areas: Lessons from the TryAR Labs Channel"
+      name="twitter:title"
+    />
+    <meta
+      content="Exact YouTube banner safe areas, a reproducible HTML-to-image workflow, watermark settings and profile fields that make a channel look finished."
+      name="twitter:description"
+    />
+    <meta
+      content="https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp"
+      name="twitter:image"
+    />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://tech.hirawat.in/#organization",
+            "name": "HTECH",
+            "legalName": "HIRAWATTECH",
+            "url": "https://tech.hirawat.in/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://tech.hirawat.in/assets/images/logos/hirawat-tech-500-logo.webp"
+            }
+          },
+          {
+            "@type": "BlogPosting",
+            "@id": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/#article",
+            "headline": "YouTube Banner Safe Areas: Lessons from the TryAR Labs Channel",
+            "description": "Exact YouTube banner safe areas, a reproducible HTML-to-image workflow, watermark settings and profile fields that make a channel look finished.",
+            "image": [
+              "https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp",
+              "https://tech.hirawat.in/assets/images/blog/youtube-channel-banner-tryar-labs.webp"
+            ],
+            "datePublished": "2026-12-19T10:00:00+05:30",
+            "dateModified": "2026-12-19T10:00:00+05:30",
+            "inLanguage": "en-IN",
+            "articleSection": "Brand systems",
+            "keywords": [
+              "YouTube channel banner size",
+              "YouTube banner safe area",
+              "YouTube watermark size",
+              "channel branding"
+            ],
+            "wordCount": 1645,
+            "author": {
+              "@type": "Organization",
+              "name": "HTECH",
+              "url": "https://tech.hirawat.in/"
+            },
+            "publisher": {
+              "@id": "https://tech.hirawat.in/#organization"
+            },
+            "mainEntityOfPage": {
+              "@id": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/"
+            },
+            "isPartOf": {
+              "@id": "https://tech.hirawat.in/blog/#blog"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://tech.hirawat.in/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://tech.hirawat.in/blog/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "YouTube Banner Safe Areas",
+                "item": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Styles -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      as="font"
+      crossorigin=""
+      href="/assets/fonts/Alata-Regular.ttf"
+      rel="preload"
+      type="font/ttf"
+    />
+    <link rel="stylesheet" href="/assets/styles/style.css" />
+    <link rel="stylesheet" href="/assets/styles/blog.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script
+      defer=""
+      src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.14.8/cdn.min.js"
+    ></script>
+    <link
+      href="/assets/images/logos/hirawat-tech-500-logo.webp"
+      rel="icon"
+      type="image/webp"
+    />
+  </head>
+  <body class="antialiased text-gray-800 min-h-screen flex flex-col">
+    <a
+      class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-50 focus:p-4 focus:bg-white focus:text-black"
+      href="#main-content"
+    >
+      Skip to main content
+    </a>
+
+    <header aria-label="Main site header" class="sticky top-0 z-50" role="banner" x-data="{ isOpen: false }">
+      <div class="sticky-banner text-white py-2 px-4 flex justify-center items-center space-x-2">
+        <span>Latest Product ➝</span>
+        <a class="hover:text-blue-400 transition-colors duration-300" href="https://tryar.in" target="_blank" rel="noopener">
+          TryAR</a
+        >
+      </div>
+      <nav aria-label="Primary navigation" class="floating-navbar" role="navigation">
+        <div class="flex justify-between items-center h-16 px-6">
+          <div class="flex-shrink-0 flex items-center">
+            <a aria-label="HTECH Homepage" class="logo-text no-underline hover:opacity-80 transition-opacity duration-300" href="/">
+              <span class="hirawat">Hirawat</span><span class="tech">Tech</span>
+            </a>
+          </div>
+          <div class="hidden md:flex space-x-2 mx-auto justify-center flex-grow">
+            <a class="nav-link" href="/#about">About</a>
+            <a class="nav-link" href="/#services">Services</a>
+            <a class="nav-link" href="/#portfolio">Portfolio</a>
+            <a class="nav-link" href="/blog/">Blog</a>
+          </div>
+          <a
+            class="hidden md:inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-full px-5 py-2 ml-4 transition-all text-lg shadow-sm border-0"
+            href="/pages/contact.html"
+          >
+            <img alt="" class="w-5 h-5 mr-2 text-white" height="20" src="/assets/images/icons/email.svg" width="20" />
+            Contact
+          </a>
+          <button
+            @click="isOpen = !isOpen"
+            aria-label="Toggle menu"
+            class="md:hidden inline-flex items-center p-2 rounded-md text-white hover:text-blue-400 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500"
+          >
+            <img alt="Menu icon" class="h-6 w-6" decoding="async" loading="lazy" src="/assets/images/icons/menu.svg" width="24" height="24" x-show="!isOpen" />
+            <img alt="Close icon" class="h-6 w-6" decoding="async" loading="lazy" src="/assets/images/icons/close.svg" width="24" height="24" x-show="isOpen" />
+          </button>
+        </div>
+        <div
+          @click.away="isOpen = false"
+          class="md:hidden"
+          style="display: none"
+          x-show="isOpen"
+          x-transition:enter="transition ease-out duration-200"
+          x-transition:enter-end="opacity-100 translate-y-0"
+          x-transition:enter-start="opacity-0 -translate-y-1"
+          x-transition:leave="transition ease-in duration-150"
+          x-transition:leave-end="opacity-0 -translate-y-1"
+          x-transition:leave-start="opacity-100 translate-y-0"
+        >
+          <div class="px-2 pt-2 pb-3 space-y-1 bg-slate-800 bg-opacity-90 backdrop-blur-md border-t border-slate-700 rounded-b-lg">
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/">Home</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/#about">About</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/#services">Services</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/#portfolio">Portfolio</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/blog/">Blog</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/pages/contact.html">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 relative" id="main-content">
+      <article class="blog-article">
+        <div class="blog-hero">
+          <div class="blog-container">
+            <nav aria-label="Breadcrumb" class="blog-crumbs">
+              <a href="/">Home</a>
+              <span aria-hidden="true">/</span>
+              <a href="/blog/">Blog</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">YouTube banner safe areas</span>
+            </nav>
+
+            <div class="blog-kicker">Brand systems · Behind the build</div>
+            <h1 class="blog-title">
+              YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel
+            </h1>
+            <p class="blog-deck">
+              The channel already had a name, a handle, a profile picture and two
+              videos. It still looked unfinished because five profile fields were
+              blank. Here are the exact dimensions, the HTML-to-image workflow,
+              and the small details that made the profile hold together on every
+              screen.
+            </p>
+            <div class="blog-meta">
+              <span><strong>HTECH</strong> Editorial</span>
+              <span aria-hidden="true" class="blog-meta__dot"></span>
+              <time datetime="2026-12-19">19 December 2026</time>
+              <span aria-hidden="true" class="blog-meta__dot"></span>
+              <span>8 min read</span>
+              <span aria-hidden="true" class="blog-meta__dot"></span>
+              <span>Brand systems</span>
+            </div>
+          </div>
+
+          <div class="blog-container">
+            <figure class="blog-hero-figure">
+              <img
+                alt="TryAR Labs YouTube channel banner with the headline 3D print cost estimator, the TryAR Labs logo and the URL estimator.tryar.in"
+                fetchpriority="high"
+                height="900"
+                src="/assets/images/blog/youtube-channel-banner-tryar-labs.webp"
+                width="1600"
+              />
+              <figcaption>
+                The published TryAR Labs channel banner. Everything that must
+                survive mobile and desktop crops sits inside the centre
+                1544 × 423 px safe area; the isometric cube clusters live in the
+                outer wings.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="blog-main">
+          <div class="blog-container blog-layout">
+            <div class="blog-prose">
+              <p>
+                A YouTube channel profile is a landing page, not a settings
+                screen. When someone clicks through from a short or a search
+                result, the banner, description, links and contact field answer
+                three questions before a single video plays: who is this, what
+                do they make, and where do I go next.
+              </p>
+              <p>
+                We recently set up the
+                <a href="https://www.youtube.com/@TryARLabs" target="_blank" rel="noopener">TryAR Labs</a>
+                channel for our 3D printing and AR tools. Name, handle, profile
+                picture and two uploads were already in place. The banner,
+                description, links, contact email and video watermark were
+                empty. Filling them took one focused session; the useful part
+                was how many decisions came straight from Studio's crop
+                rectangles rather than taste.
+              </p>
+
+              <h2 id="safe-area-numbers">The only numbers you need</h2>
+              <p>
+                YouTube Studio asks for a banner of at least
+                <strong>2048 × 1152 px</strong> and no more than 6 MB. When we
+                opened the upload crop dialog, it recommended an image of at
+                least <strong>2560 × 1440 px</strong> for the best results, so
+                we rendered the final asset at 2560 × 1440 px. The upload was
+                still comfortably under the file limit at about 1.5 MB.
+              </p>
+              <p>
+                The crop dialog is the real specification. It overlays three
+                rectangles on the uploaded artwork:
+              </p>
+              <ul>
+                <li>
+                  <strong>Viewable on TV</strong> covers the full canvas. You
+                  can treat this as the poster view.
+                </li>
+                <li>
+                  <strong>Viewable on desktop</strong> is a horizontal strip
+                  across the full width. At 2560 × 1440 px, that strip is
+                  roughly <strong>2560 × 423 px</strong>.
+                </li>
+                <li>
+                  <strong>Viewable on all devices</strong> is the centred box
+                  inside that strip. At 2560 × 1440 px it works out to
+                  <strong>1544 × 423 px</strong>, the same ratio as
+                  <strong>1235 × 338 px</strong> in a 2048 × 1152 px upload.
+                </li>
+              </ul>
+
+              <div class="spec-grid" aria-label="YouTube channel branding reference sizes">
+                <div class="spec-card">
+                  <span class="spec-card__label">Banner upload</span>
+                  <span class="spec-card__value">2560 × 1440 px</span>
+                  <span class="spec-card__note">PNG or JPG, under 6 MB</span>
+                </div>
+                <div class="spec-card spec-card--amber">
+                  <span class="spec-card__label">All-device safe area</span>
+                  <span class="spec-card__value">1544 × 423 px</span>
+                  <span class="spec-card__note">centred; 1235 × 338 px at the 2048 × 1152 reference size</span>
+                </div>
+                <div class="spec-card spec-card--violet">
+                  <span class="spec-card__label">Desktop strip</span>
+                  <span class="spec-card__value">2560 × 423 px</span>
+                  <span class="spec-card__note">full width, vertically centred</span>
+                </div>
+                <div class="spec-card spec-card--emerald">
+                  <span class="spec-card__label">Video watermark</span>
+                  <span class="spec-card__value">150 × 150 px</span>
+                  <span class="spec-card__note">transparent PNG, under 1 MB</span>
+                </div>
+              </div>
+
+              <figure class="blog-figure">
+                <img
+                  alt="Diagram of a 2560 by 1440 pixel YouTube banner showing the full TV canvas, the 2560 by 423 desktop strip and the centred 1544 by 423 all-device safe area"
+                  height="780"
+                  loading="lazy"
+                  src="/assets/images/blog/youtube-banner-safe-areas.svg"
+                  width="1200"
+                />
+                <figcaption>
+                  The three visibility zones Studio shows in its crop dialog.
+                  Design the full canvas, but keep every critical element inside
+                  the amber safe area.
+                </figcaption>
+              </figure>
+
+              <p>
+                A common mistake is designing a 16:9 poster and assuming viewers
+                will see all of it. On phones, everything above and below the
+                centre strip disappears. Put the logo, headline and call to
+                action inside the safe area and treat the rest as stage
+                dressing.
+              </p>
+              <div class="blog-callout">
+                <p>
+                  <strong>Small margin, big difference.</strong> Our first draft
+                  placed the circular logo flush against the left edge of the
+                  safe area. The logo itself fit, but its soft shadow touched
+                  the crop line. Adding 24 px of inner padding and reducing the
+                  logo from 228 px to 216 px gave the mark breathing room in
+                  every preview.
+                </p>
+              </div>
+
+              <h2 id="banner-anatomy">What we put inside the safe area</h2>
+              <p>
+                The channel's first two videos were about MakerWorld Estimator,
+                so the banner leads with that product rather than a generic lab
+                slogan. The layout is intentionally simple, because a banner has
+                seconds to read:
+              </p>
+              <ul>
+                <li>
+                  A circular badge holding the TryAR Labs logo, echoing the
+                  channel avatar.
+                </li>
+                <li>
+                  A two-line headline in heavy navy type:
+                  "3D print cost estimator." with a magenta full stop.
+                </li>
+                <li>
+                  One supporting line: "Model links or STL/3MF to client-ready
+                  quotes."
+                </li>
+                <li>
+                  A navy pill holding the estimator icon and the URL
+                  <code>estimator.tryar.in</code>, plus a small "by TryAR Labs"
+                  sign-off.
+                </li>
+              </ul>
+              <p>
+                Outside the all-device box, two clusters of isometric cubes sit
+                in the desktop wings and a faint isometric grid covers the full
+                canvas for TV. Those shapes use the orange, magenta, yellow and
+                violet from the TryAR Labs logo over a warm ivory background.
+                On a phone they are cropped away, which is fine; inside the safe
+                area the text never competes with them.
+              </p>
+
+              <h2 id="html-to-image">How we rendered 2560 × 1440 from HTML</h2>
+              <p>
+                We could have assembled the banner in a slide tool or an image
+                generator. Both have the same failure mode: text positions drift
+                and brand copy gets altered when someone needs a new headline.
+                Instead we built a fixed 2048 × 1152 px HTML page with local
+                brand fonts and the logo as a local image, then let headless
+                Chrome export a crisp 2560 × 1440 px PNG.
+              </p>
+              <div class="code-block">
+                <div class="code-block__bar">
+                  <span>Render the banner at 1.25×</span>
+                  <span>macOS command</span>
+                </div>
+                <pre><code>"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+  --headless=new \
+  --disable-gpu \
+  --hide-scrollbars \
+  --no-first-run \
+  --no-default-browser-check \
+  --force-device-scale-factor=1.25 \
+  --window-size=2048,1152 \
+  --virtual-time-budget=3000 \
+  --screenshot=banner-2560.png \
+  "file://$PWD/banner.html"</code></pre>
+              </div>
+              <p>
+                The layout stays at 2048 × 1152 CSS pixels, and the 1.25 device
+                scale factor multiplies both axes to 2560 × 1440 pixels. Text and
+                vector shapes render from source at the higher resolution, so
+                nothing is upscaled. Fonts are pulled through a local
+                <code>@font-face</code> rule and the logo is a local file, so
+                the render does not depend on the network and is repeatable on
+                any machine with Chrome.
+              </p>
+              <p>
+                For reference, these are the core positioning rules from the
+                stylesheet. The safe box is derived directly from the crop
+                geometry: the 1236 px box is centred inside a 2048 px canvas, and
+                the 338 px band is centred vertically.
+              </p>
+              <div class="code-block">
+                <div class="code-block__bar">
+                  <span>Safe-area positioning</span>
+                  <span>CSS</span>
+                </div>
+                <pre><code>.band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 407px;
+  height: 338px;
+}
+
+.safe {
+  position: absolute;
+  left: 406px;
+  top: 407px;
+  width: 1236px;
+  height: 338px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}</code></pre>
+              </div>
+              <p>
+                We exported a 2048 × 1152 px version first, then noticed the crop
+                dialog asking for 2560 × 1440 px. Re-rendering with the scale
+                flag above produced the final file in one step without touching
+                the layout. If you repeat this, check the file size after export
+                and confirm the crop overlay still places your logo and headline
+                inside "Viewable on all devices" before clicking Done.
+              </p>
+
+              <h2 id="watermark">The watermark is a separate asset</h2>
+              <p>
+                The video watermark is easy to forget because it lives below the
+                profile fields. YouTube recommends a 150 × 150 px image under
+                1 MB. We used the same TryAR Labs logo inside a transparent
+                circular PNG: resize at four times the target size, apply a
+                circular mask, then downscale to 150 px for clean anti-aliased
+                edges. The final file is 13 KB.
+              </p>
+              <div class="watermark-demo" role="img" aria-label="The 150 by 150 pixel TryAR Labs watermark shown over a dark panel and a light panel">
+                <div class="watermark-panel watermark-panel--dark">
+                  <img alt="" height="150" loading="lazy" src="/assets/images/blog/tryar-labs-watermark-150.png" width="150" />
+                  <span>On dark footage</span>
+                </div>
+                <div class="watermark-panel watermark-panel--light">
+                  <img alt="" height="150" loading="lazy" src="/assets/images/blog/tryar-labs-watermark-150.png" width="150" />
+                  <span>On light footage</span>
+                </div>
+              </div>
+              <p>
+                Studio gives three display-time choices: End of video, Custom
+                start time and Entire video. We selected <strong>Entire
+                video</strong> so the mark stays in the player corner for every
+                video. Previewing the asset on both dark and light backgrounds
+                matters, because a watermark that only works on one surface will
+                vanish on half your catalogue.
+              </p>
+
+              <h2 id="profile-fields">The profile fields most channels leave blank</h2>
+              <p>
+                The banner and watermark get the visual attention, but the text
+                and link fields do the search and navigation work. Here is what
+                we filled and why:
+              </p>
+              <h3>Description</h3>
+              <p>
+                YouTube allows up to 1000 characters in the channel description;
+                ours is 748 characters. It appears in the About section and in
+                search results, so we wrote it like a short landing page:
+              </p>
+              <ul>
+                <li>
+                  One opening sentence describing TryAR Labs and what it builds.
+                </li>
+                <li>
+                  One paragraph for MakerWorld Estimator that explains the input
+                  (model link or STL/3MF) and the output (filament weight, print
+                  time, plates, purge, margin) instead of adjectives.
+                </li>
+                <li>
+                  One short paragraph for TryAR, the parent 3D/AR product-page
+                  tool.
+                </li>
+                <li>
+                  Final lines with the calculator URL, the main site URL and a
+                  business inquiry email.
+                </li>
+              </ul>
+              <h3>Links</h3>
+              <p>
+                We added five links with short action titles: 3D Print Cost
+                Calculator, TryAR: 3D &amp; AR Product Pages, Chrome Extension,
+                Firefox Add-on and Support &amp; Help. Before saving, we opened
+                every candidate URL. A GitHub repository link we wanted to
+                include returned a 404, so it was dropped. A dead link on a
+                channel profile costs trust immediately; verify each URL and
+                give it a title that names the destination.
+              </p>
+              <h3>Contact info</h3>
+              <p>
+                The business email field is public in the About section. We set
+                it to <code>contact@tryar.in</code>, an inbox someone actively
+                monitors, rather than a personal address. The contacts section
+                sat next to the video watermark upload in Studio, which is how
+                the missing watermark came to our attention in the first place.
+              </p>
+              <p>
+                We left the existing name, handle, profile picture and
+                collaborations setting untouched. Studio limits name and handle
+                changes to twice in a 14-day window, so there is no reason to
+                churn them during a profile cleanup.
+              </p>
+
+              <h2 id="publish-verify">Publish, reload, verify</h2>
+              <p>
+                Editing in Studio does not change the public channel until you
+                click <strong>Publish</strong> in the top-right corner. After
+                publishing, the Cancel and Publish buttons disabled. We reloaded
+                the customization page and read every field back: the
+                748-character description, all five title and URL pairs, the
+                contact email, the watermark radio set to Entire video, and the
+                banner preview were all present.
+              </p>
+              <p>
+                Public pages can trail Studio by a few minutes while caches
+                refresh, so treat the saved Studio state as the source of truth
+                and give the public About tab a moment before checking it.
+              </p>
+              <div class="blog-callout blog-callout--amber">
+                <p><strong>Our channel profile checklist</strong></p>
+                <ul class="blog-checklist">
+                  <li>Logo, headline and call to action sit inside the all-device safe area.</li>
+                  <li>Banner exported at 2560 × 1440 px, under 6 MB, checked in Studio's crop overlay.</li>
+                  <li>Watermark is a 150 × 150 px transparent PNG, previewed on dark and light footage.</li>
+                  <li>Description is under 1000 characters and opens with what you make.</li>
+                  <li>Every link URL returns a valid page and has a descriptive title.</li>
+                  <li>Contact email is monitored by a human.</li>
+                  <li>Published, reloaded, and every field verified.</li>
+                </ul>
+              </div>
+
+              <h2 id="takeaway">What we took away</h2>
+              <p>
+                A channel with uploads and an empty profile wastes the traffic it
+                already has. The fix is not a redesign every week; it is a
+                small set of assets built to a specification: one banner sized
+                for the safe area, one transparent watermark, one description
+                that names inputs and outputs, one set of verified links and one
+                monitored inbox.
+              </p>
+              <p>
+                The HTML-to-image pipeline is worth keeping. The same approach
+                works for Open Graph covers, conference slides and social
+                headers, and it turns brand copy into a versionable file instead
+                of a one-off export. Once the layout is right, changing a
+                headline or URL is a one-line edit and a fresh render.
+              </p>
+
+              <div class="blog-tags" aria-label="Article tags">
+                <span class="blog-tag">Brand systems</span>
+                <span class="blog-tag">YouTube</span>
+                <span class="blog-tag">Design workflow</span>
+                <span class="blog-tag">TryAR Labs</span>
+              </div>
+
+              <div class="blog-cta">
+                <h2>Need a brand system that survives every screen?</h2>
+                <p>
+                  HTECH builds 3D/AR experiences, D2C platforms and automation
+                  systems. If your product, channel or storefront needs a
+                  consistent visual system and a repeatable asset pipeline, tell
+                  us what you are shipping.
+                </p>
+                <a class="blog-btn" href="/pages/contact.html">Talk to HTECH <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+
+            <aside aria-label="Article sidebar" class="blog-aside">
+              <nav aria-label="On this page" class="blog-toc">
+                <h2>On this page</h2>
+                <ol>
+                  <li><a href="#safe-area-numbers">The only numbers you need</a></li>
+                  <li><a href="#banner-anatomy">Inside the safe area</a></li>
+                  <li><a href="#html-to-image">Rendering from HTML</a></li>
+                  <li><a href="#watermark">The video watermark</a></li>
+                  <li><a href="#profile-fields">Profile fields to fill</a></li>
+                  <li><a href="#publish-verify">Publish and verify</a></li>
+                  <li><a href="#takeaway">What we took away</a></li>
+                </ol>
+              </nav>
+              <div class="blog-side-card">
+                <p>
+                  <strong>Have a product to launch?</strong>
+                  We design and build 3D/AR product experiences, D2C stores and
+                  automation tools.
+                </p>
+                <a href="/pages/contact.html">Start a conversation <span aria-hidden="true">→</span></a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer aria-label="Site footer" class="bg-gradient-to-b from-gray-900 to-black text-white py-12" role="contentinfo">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col items-center mb-10">
+          <a aria-label="HTECH Homepage" class="logo-text no-underline text-2xl mb-3" href="/">
+            <span class="hirawat">Hirawat</span><span class="tech">Tech</span>
+          </a>
+          <p class="text-gray-400 text-center max-w-md">
+            Transforming D2C brands through innovative 3D/AR experiences and
+            intelligent automation
+          </p>
+        </div>
+        <div class="relative h-px w-full max-w-3xl mx-auto mb-10">
+          <div class="absolute inset-0 bg-gradient-to-r from-transparent via-blue-500 to-transparent"></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-10">
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Professional</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="https://www.linkedin.com/company/hirawat-tech" target="_blank" rel="noopener">
+                <i class="fab fa-linkedin mr-2"></i>LinkedIn
+              </a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="https://contra.com/vhirawat" target="_blank" rel="noopener">
+                <i class="fas fa-briefcase mr-2"></i>Contra
+              </a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="https://www.upwork.com/o/companies/~0163411dd2622fc83f/" target="_blank" rel="noopener">
+                <i class="fas fa-laptop-code mr-2"></i>Upwork
+              </a>
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Products</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/products/tryar.html">TryAR</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/products/piwhatsapp.html">PiWhatsApp</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/#services">Services</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/#portfolio">Portfolio</a>
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Company</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/about.html">About Us</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/blog/">Blog</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/contact.html">Contact Us</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/pricing.html">Pricing</a>
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Legal</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/terms.html">Terms of Service</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/privacy.html">Privacy Policy</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/refund.html">Refund Policy</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/cookies.html">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-center pt-6 border-t border-gray-800">
+          <p class="text-gray-400 text-sm mb-4 md:mb-0">
+            © 2025 HIRAWATTECH. All rights reserved.
+          </p>
+          <div class="flex space-x-6">
+            <a aria-label="LinkedIn" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" href="https://www.linkedin.com/company/hirawat-tech" target="_blank" rel="noopener">
+              <i class="fab fa-linkedin text-xl"></i>
+            </a>
+            <a aria-label="GitHub" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" href="https://github.com/hirawat" target="_blank" rel="noopener">
+              <i class="fab fa-github text-xl"></i>
+            </a>
+            <a aria-label="Instagram" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" href="https://instagram.com/tryar.in" target="_blank" rel="noopener">
+              <i class="fab fa-instagram text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("alpine:init", () => {
+        Alpine.data("mobileMenu", () => ({
+          isOpen: false,
+          init() {
+            this.$watch("isOpen", (value) => {
+              document.body.style.overflow = value ? "hidden" : "";
+            });
+            window.addEventListener("keydown", (e) => {
+              if (e.key === "Escape" && this.isOpen) {
+                this.isOpen = false;
+              }
+            });
+          },
+          toggle() {
+            this.isOpen = !this.isOpen;
+          },
+          close() {
+            this.isOpen = false;
+          },
+        }));
+      });
+    </script>
+  </body>
+</html>

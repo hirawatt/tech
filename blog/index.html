@@ -1,0 +1,387 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#ffffff" name="theme-color" />
+    <title>
+      Blog - HTECH | 3D/AR, Web Engineering &amp; Brand Systems
+    </title>
+    <meta
+      content="Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation for D2C brands and product teams."
+      name="description"
+    />
+    <meta
+      content="HTECH blog, YouTube channel branding, 3D AR development, web engineering, automation, D2C brands"
+      name="keywords"
+    />
+    <link href="https://tech.hirawat.in/blog/" rel="canonical" />
+
+    <!-- Open Graph -->
+    <meta content="Blog - HTECH" property="og:title" />
+    <meta
+      content="Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation."
+      property="og:description"
+    />
+    <meta
+      content="https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp"
+      property="og:image"
+    />
+    <meta content="https://tech.hirawat.in/blog/" property="og:url" />
+    <meta content="website" property="og:type" />
+    <meta content="en_IN" property="og:locale" />
+    <meta content="HTECH" property="og:site_name" />
+
+    <!-- Twitter -->
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="@HirawatTech" name="twitter:site" />
+    <meta content="Blog - HTECH" name="twitter:title" />
+    <meta
+      content="Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation."
+      name="twitter:description"
+    />
+    <meta
+      content="https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp"
+      name="twitter:image"
+    />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "@id": "https://tech.hirawat.in/blog/#blog",
+        "name": "HTECH Blog",
+        "description": "Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation.",
+        "url": "https://tech.hirawat.in/blog/",
+        "inLanguage": "en-IN",
+        "publisher": {
+          "@type": "Organization",
+          "name": "HTECH",
+          "url": "https://tech.hirawat.in/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tech.hirawat.in/assets/images/logos/hirawat-tech-500-logo.webp"
+          }
+        },
+        "blogPost": [
+          {
+            "@type": "BlogPosting",
+            "headline": "YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel",
+            "url": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/",
+            "datePublished": "2026-12-19",
+            "author": {
+              "@type": "Organization",
+              "name": "HTECH"
+            },
+            "image": "https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Styles -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      as="font"
+      crossorigin=""
+      href="/assets/fonts/Alata-Regular.ttf"
+      rel="preload"
+      type="font/ttf"
+    />
+    <link rel="stylesheet" href="/assets/styles/style.css" />
+    <link rel="stylesheet" href="/assets/styles/blog.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script
+      defer=""
+      src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.14.8/cdn.min.js"
+    ></script>
+    <link
+      href="/assets/images/logos/hirawat-tech-500-logo.webp"
+      rel="icon"
+      type="image/webp"
+    />
+  </head>
+  <body class="antialiased text-gray-800 min-h-screen flex flex-col">
+    <a
+      class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-50 focus:p-4 focus:bg-white focus:text-black"
+      href="#main-content"
+    >
+      Skip to main content
+    </a>
+
+    <header aria-label="Main site header" class="sticky top-0 z-50" role="banner" x-data="{ isOpen: false }">
+      <div class="sticky-banner text-white py-2 px-4 flex justify-center items-center space-x-2">
+        <span>Latest Product ➝</span>
+        <a class="hover:text-blue-400 transition-colors duration-300" href="https://tryar.in" target="_blank" rel="noopener">
+          TryAR</a
+        >
+      </div>
+      <nav aria-label="Primary navigation" class="floating-navbar" role="navigation">
+        <div class="flex justify-between items-center h-16 px-6">
+          <div class="flex-shrink-0 flex items-center">
+            <a aria-label="HTECH Homepage" class="logo-text no-underline hover:opacity-80 transition-opacity duration-300" href="/">
+              <span class="hirawat">Hirawat</span><span class="tech">Tech</span>
+            </a>
+          </div>
+          <div class="hidden md:flex space-x-2 mx-auto justify-center flex-grow">
+            <a class="nav-link" href="/#about">About</a>
+            <a class="nav-link" href="/#services">Services</a>
+            <a class="nav-link" href="/#portfolio">Portfolio</a>
+            <a class="nav-link" href="/blog/">Blog</a>
+          </div>
+          <a
+            class="hidden md:inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-full px-5 py-2 ml-4 transition-all text-lg shadow-sm border-0"
+            href="/pages/contact.html"
+          >
+            <img alt="" class="w-5 h-5 mr-2 text-white" height="20" src="/assets/images/icons/email.svg" width="20" />
+            Contact
+          </a>
+          <button
+            @click="isOpen = !isOpen"
+            aria-label="Toggle menu"
+            class="md:hidden inline-flex items-center p-2 rounded-md text-white hover:text-blue-400 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500"
+          >
+            <img alt="Menu icon" class="h-6 w-6" decoding="async" loading="lazy" src="/assets/images/icons/menu.svg" width="24" height="24" x-show="!isOpen" />
+            <img alt="Close icon" class="h-6 w-6" decoding="async" loading="lazy" src="/assets/images/icons/close.svg" width="24" height="24" x-show="isOpen" />
+          </button>
+        </div>
+        <div
+          @click.away="isOpen = false"
+          class="md:hidden"
+          style="display: none"
+          x-show="isOpen"
+          x-transition:enter="transition ease-out duration-200"
+          x-transition:enter-end="opacity-100 translate-y-0"
+          x-transition:enter-start="opacity-0 -translate-y-1"
+          x-transition:leave="transition ease-in duration-150"
+          x-transition:leave-end="opacity-0 -translate-y-1"
+          x-transition:leave-start="opacity-100 translate-y-0"
+        >
+          <div class="px-2 pt-2 pb-3 space-y-1 bg-slate-800 bg-opacity-90 backdrop-blur-md border-t border-slate-700 rounded-b-lg">
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/">Home</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/#about">About</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/#services">Services</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/#portfolio">Portfolio</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/blog/">Blog</a>
+            <a @click="isOpen = false" class="nav-link-mobile text-white hover:text-blue-400 hover:bg-slate-700" href="/pages/contact.html">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 relative" id="main-content">
+      <section class="blog-hero blog-listing-hero">
+        <div class="blog-container">
+          <nav aria-label="Breadcrumb" class="blog-crumbs">
+            <a href="/">Home</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Blog</span>
+          </nav>
+          <div class="blog-kicker">HTECH Journal</div>
+          <h1 class="blog-title">Practical notes from the workshop.</h1>
+          <p class="blog-deck">
+            Short, specific write-ups from the work we do: brand systems that
+            hold up across screens, 3D/AR experiences, fast web builds and the
+            automation that keeps them running.
+          </p>
+        </div>
+      </section>
+
+      <div class="blog-listing-main">
+        <div class="blog-container">
+          <div class="blog-section-heading">
+            <h2>Latest article</h2>
+            <span>1 published</span>
+          </div>
+
+          <article class="blog-featured">
+            <a
+              aria-label="Read YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel"
+              class="blog-featured__media"
+              href="/blog/youtube-channel-banner-safe-area/"
+            >
+              <img
+                alt="TryAR Labs YouTube channel banner with the headline 3D print cost estimator and estimator.tryar.in URL"
+                fetchpriority="high"
+                height="900"
+                src="/assets/images/blog/youtube-channel-banner-tryar-labs.webp"
+                width="1600"
+              />
+            </a>
+            <div class="blog-featured__body">
+              <div class="blog-card-meta">
+                <span class="blog-card-tag">Brand systems</span>
+                <time datetime="2026-12-19">19 December 2026</time>
+                <span aria-hidden="true">·</span>
+                <span>8 min read</span>
+              </div>
+              <h3>
+                <a href="/blog/youtube-channel-banner-safe-area/">
+                  YouTube Channel Banner Safe Area: Lessons from Building the
+                  TryAR Labs Channel
+                </a>
+              </h3>
+              <p>
+                We filled every empty section of a YouTube Studio profile in one
+                sitting. Here are the exact banner and safe-area dimensions, a
+                reproducible HTML-to-image render command, the watermark setup
+                and the profile fields most channels leave blank.
+              </p>
+              <a class="blog-read-link" href="/blog/youtube-channel-banner-safe-area/">
+                Read the article <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <div class="blog-section-heading">
+            <h2>What we write about</h2>
+            <span>Topics</span>
+          </div>
+          <div class="blog-topics">
+            <div class="blog-topic">
+              <span class="blog-topic__icon" aria-hidden="true"><i class="fas fa-pen-ruler"></i></span>
+              <h3>Brand systems &amp; design ops</h3>
+              <p>
+                Repeatable asset pipelines for channel art, launch covers and
+                product pages that stay consistent across screens.
+              </p>
+            </div>
+            <div class="blog-topic">
+              <span class="blog-topic__icon" aria-hidden="true"><i class="fas fa-cube"></i></span>
+              <h3>3D/AR &amp; web engineering</h3>
+              <p>
+                Notes from shipping WebGL viewers, AR product pages, static
+                sites and performance-first frontends.
+              </p>
+            </div>
+            <div class="blog-topic">
+              <span class="blog-topic__icon" aria-hidden="true"><i class="fas fa-bolt"></i></span>
+              <h3>Automation &amp; growth</h3>
+              <p>
+                Workflows and data plumbing that remove repetitive steps from
+                e-commerce, marketing and operations teams.
+              </p>
+            </div>
+          </div>
+
+          <div class="blog-listing-cta">
+            <div>
+              <h2>Have a project worth writing about?</h2>
+              <p>
+                We partner with D2C brands and product teams on 3D/AR
+                experiences, storefronts, web builds and automation. Tell us
+                what you are trying to ship.
+              </p>
+            </div>
+            <a class="blog-btn" href="/pages/contact.html">Talk to HTECH <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer aria-label="Site footer" class="bg-gradient-to-b from-gray-900 to-black text-white py-12" role="contentinfo">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col items-center mb-10">
+          <a aria-label="HTECH Homepage" class="logo-text no-underline text-2xl mb-3" href="/">
+            <span class="hirawat">Hirawat</span><span class="tech">Tech</span>
+          </a>
+          <p class="text-gray-400 text-center max-w-md">
+            Transforming D2C brands through innovative 3D/AR experiences and
+            intelligent automation
+          </p>
+        </div>
+        <div class="relative h-px w-full max-w-3xl mx-auto mb-10">
+          <div class="absolute inset-0 bg-gradient-to-r from-transparent via-blue-500 to-transparent"></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-10">
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Professional</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="https://www.linkedin.com/company/hirawat-tech" target="_blank" rel="noopener">
+                <i class="fab fa-linkedin mr-2"></i>LinkedIn
+              </a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="https://contra.com/vhirawat" target="_blank" rel="noopener">
+                <i class="fas fa-briefcase mr-2"></i>Contra
+              </a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="https://www.upwork.com/o/companies/~0163411dd2622fc83f/" target="_blank" rel="noopener">
+                <i class="fas fa-laptop-code mr-2"></i>Upwork
+              </a>
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Products</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/products/tryar.html">TryAR</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/products/piwhatsapp.html">PiWhatsApp</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/#services">Services</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/#portfolio">Portfolio</a>
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Company</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/about.html">About Us</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/blog/">Blog</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/contact.html">Contact Us</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/pricing.html">Pricing</a>
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-lg font-semibold mb-4 text-blue-400">Legal</h3>
+            <div class="space-y-3">
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/terms.html">Terms of Service</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/privacy.html">Privacy Policy</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/refund.html">Refund Policy</a>
+              <a class="block hover:text-blue-400 transition-colors duration-300" href="/pages/cookies.html">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-center pt-6 border-t border-gray-800">
+          <p class="text-gray-400 text-sm mb-4 md:mb-0">
+            © 2025 HIRAWATTECH. All rights reserved.
+          </p>
+          <div class="flex space-x-6">
+            <a aria-label="LinkedIn" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" href="https://www.linkedin.com/company/hirawat-tech" target="_blank" rel="noopener">
+              <i class="fab fa-linkedin text-xl"></i>
+            </a>
+            <a aria-label="GitHub" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" href="https://github.com/hirawat" target="_blank" rel="noopener">
+              <i class="fab fa-github text-xl"></i>
+            </a>
+            <a aria-label="Instagram" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" href="https://instagram.com/tryar.in" target="_blank" rel="noopener">
+              <i class="fab fa-instagram text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("alpine:init", () => {
+        Alpine.data("mobileMenu", () => ({
+          isOpen: false,
+          init() {
+            this.$watch("isOpen", (value) => {
+              document.body.style.overflow = value ? "hidden" : "";
+            });
+            window.addEventListener("keydown", (e) => {
+              if (e.key === "Escape" && this.isOpen) {
+                this.isOpen = false;
+              }
+            });
+          },
+          toggle() {
+            this.isOpen = !this.isOpen;
+          },
+          close() {
+            this.isOpen = false;
+          },
+        }));
+      });
+    </script>
+  </body>
+</html>

@@ -127,6 +127,11 @@ Leading Indian technology agency transforming D2C (Direct-to-Consumer) brands th
 - 200% improvement in social shares
 - 45% increase in brand awareness through effects
 
+## Blog & Resources
+- **Blog**: https://tech.hirawat.in/blog/
+- **YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
+  * Covers YouTube channel banner dimensions (2560 × 1440 upload, 1544 × 423 all-device safe area, 1235 × 338 at the 2048 × 1152 reference size), an HTML-to-image render workflow, 150 × 150 video watermark setup, and the profile description, links and contact fields brands usually leave blank.
+
 ## Featured Products & Solutions
 
 ### TryAR Platform (tryar.in)
@@ -429,6 +434,6 @@ Leading Indian technology agency transforming D2C (Direct-to-Consumer) brands th
 
 ---
 
-**Last Updated**: January 2026
+**Last Updated**: December 2026
 
 This comprehensive overview provides LLM models, business partners, and prospective clients with detailed information about HTECH's complete service offerings, proven results, team expertise, technological capabilities, and industry-leading solutions across e-commerce, 3D/AR, social media effects, and business automation.
