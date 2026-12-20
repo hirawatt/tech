@@ -1,74 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tech.hirawat.in/</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tech.hirawat.in/assets/images/og/htech-og-cover.png</image:loc>
+      <image:title>HTECH — D2C platforms, 3D/AR experiences and smart automation</image:title>
+    </image:image>
   </url>
-
   <url>
     <loc>https://tech.hirawat.in/pages/about.html</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://tech.hirawat.in/pages/contact.html</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <url>
-    <loc>https://tech.hirawat.in/pages/privacy.html</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://tech.hirawat.in/pages/cookies.html</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://tech.hirawat.in/pages/terms.html</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://tech.hirawat.in/pages/refund.html</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
   <url>
     <loc>https://tech.hirawat.in/pages/pricing.html</loc>
-    <lastmod>2024-07-29T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://tech.hirawat.in/products/tryar.html</loc>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tech.hirawat.in/products/piwhatsapp.html</loc>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://tech.hirawat.in/blog/</loc>
-    <lastmod>2026-12-19T10:00:00+05:30</lastmod>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp</image:loc>
+      <image:title>YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel</image:title>
+    </image:image>
   </url>
-
   <url>
     <loc>https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/</loc>
     <lastmod>2026-12-19T10:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp</image:loc>
+      <image:title>YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tech.hirawat.in/assets/images/blog/youtube-channel-banner-tryar-labs.webp</image:loc>
+      <image:title>TryAR Labs YouTube channel banner</image:title>
+    </image:image>
   </url>
-
+  <url>
+    <loc>https://tech.hirawat.in/pages/privacy.html</loc>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://tech.hirawat.in/pages/cookies.html</loc>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://tech.hirawat.in/pages/terms.html</loc>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://tech.hirawat.in/pages/refund.html</loc>
+    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
 </urlset>

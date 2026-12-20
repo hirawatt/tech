@@ -1,13 +1,35 @@
 # HTECH - Comprehensive Technology Solutions Provider
 
+> HTECH is an Indian technology agency building D2C e-commerce platforms, 3D/AR product experiences, web engineering and smart business automation for brands. This file is the curated LLM/answer-engine index for https://tech.hirawat.in/.
+
 ## Company Overview
 - **Name**: HTECH
 - **Location**: India
 - **Website**: https://tech.hirawat.in/
 - **Primary Email**: tech@hirawat.in
 - **Specialized Contact**: contact@tryar.in (3D & AR Solutions)
-- **Phone**: +91-98303-01891
+- **Phone / WhatsApp**: +91-98303-01891
 - **LinkedIn**: https://www.linkedin.com/company/hirawat-tech
+
+## Canonical Site Index
+- **Home**: https://tech.hirawat.in/
+- **About**: https://tech.hirawat.in/pages/about.html
+- **Contact**: https://tech.hirawat.in/pages/contact.html
+- **Pricing**: https://tech.hirawat.in/pages/pricing.html
+- **TryAR Product**: https://tech.hirawat.in/products/tryar.html
+- **πWhatsApp Product**: https://tech.hirawat.in/products/piwhatsapp.html
+- **Blog**: https://tech.hirawat.in/blog/
+- **Blog Article — YouTube Channel Banner Safe Area**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
+- **RSS Feed**: https://tech.hirawat.in/feed.xml
+- **JSON Feed**: https://tech.hirawat.in/feed.json
+- **Full LLM Corpus**: https://tech.hirawat.in/llms-full.txt
+- **Brand Facts**: https://tech.hirawat.in/brand.txt
+- **AI Usage Preferences**: https://tech.hirawat.in/ai.txt
+- **Sitemap**: https://tech.hirawat.in/sitemap.xml
+- **Privacy Policy**: https://tech.hirawat.in/pages/privacy.html
+- **Terms of Service**: https://tech.hirawat.in/pages/terms.html
+- **Cookie Policy**: https://tech.hirawat.in/pages/cookies.html
+- **Refund Policy**: https://tech.hirawat.in/pages/refund.html
 
 ## Mission Statement
 Leading Indian technology agency transforming D2C (Direct-to-Consumer) brands through innovative solutions, cutting-edge 3D/AR experiences, social media effect creation, and intelligent automation systems.

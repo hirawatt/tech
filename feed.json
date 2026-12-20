@@ -1,0 +1,44 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "HTECH Blog",
+  "home_page_url": "https://tech.hirawat.in/blog/",
+  "feed_url": "https://tech.hirawat.in/feed.json",
+  "description": "Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation.",
+  "language": "en-IN",
+  "authors": [
+    {
+      "name": "HTECH",
+      "url": "https://tech.hirawat.in/"
+    }
+  ],
+  "icon": "https://tech.hirawat.in/assets/images/logos/htech-logo-512.png",
+  "favicon": "https://tech.hirawat.in/favicon.svg",
+  "items": [
+    {
+      "id": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/",
+      "url": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/",
+      "title": "YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel",
+      "summary": "Exact YouTube banner and safe-area dimensions, a reproducible HTML-to-image render workflow, watermark setup and the profile fields most channels leave blank.",
+      "content_text": "The channel already had a name, a handle, a profile picture and two videos. It still looked unfinished because five profile fields were blank. YouTube channel banner dimensions: upload 2560 × 1440 px. The all-device safe area is 1544 × 423 px at the centre, which equals 1235 × 338 px at the 2048 × 1152 reference size. The article covers a reproducible HTML-to-image render workflow, a separate 150 × 150 px video watermark, and the profile description, links and contact fields most channels leave blank.",
+      "content_html": "<p>The channel already had a name, a handle, a profile picture and two videos. It still looked unfinished because five profile fields were blank.</p>\n<p>YouTube channel banner dimensions: upload 2560 × 1440 px. The all-device safe area is 1544 × 423 px at the centre, which equals 1235 × 338 px at the 2048 × 1152 reference size. Desktop shows a centred 2560 × 423 px strip; TV shows the full 2560 × 1440 px canvas.</p>\n<p>The article covers the exact numbers, the HTML-to-image render workflow used to build the banner, the separate 150 × 150 px video watermark, and the profile description, links and contact fields most channels leave blank.</p>",
+      "date_published": "2026-12-19T10:00:00+05:30",
+      "date_modified": "2026-12-19T10:00:00+05:30",
+      "authors": [
+        {
+          "name": "HTECH",
+          "url": "https://tech.hirawat.in/"
+        }
+      ],
+      "image": "https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp",
+      "banner_image": "https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp",
+      "tags": [
+        "Brand systems",
+        "YouTube",
+        "Channel branding",
+        "TryAR Labs",
+        "HTECH"
+      ],
+      "language": "en-IN"
+    }
+  ]
+}

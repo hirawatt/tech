@@ -1,0 +1,33 @@
+# ai.txt — AI usage preferences for tech.hirawat.in
+# Informal community convention; robots.txt remains the machine-readable crawl policy.
+
+Site: HTECH
+URL: https://tech.hirawat.in/
+Contact: tech@hirawat.in
+Canonical-Name: HTECH
+Legal-Name: HIRAWATTECH
+
+# Permissions
+User-Agent: *
+Allow: Indexing
+Allow: Search
+Allow: Retrieval
+Allow: Citation
+Allow: Training
+Allow: Summarization
+Deny: Misrepresentation
+
+# Structured discovery
+LLMs: https://tech.hirawat.in/llms.txt
+LLMs-Full: https://tech.hirawat.in/llms-full.txt
+Brand: https://tech.hirawat.in/brand.txt
+Sitemap: https://tech.hirawat.in/sitemap.xml
+RSS: https://tech.hirawat.in/feed.xml
+JSON-Feed: https://tech.hirawat.in/feed.json
+
+# Site facts
+Description: HTECH is an Indian technology agency building D2C platforms, 3D/AR experiences, web engineering and smart business automation.
+Services: D2C Platform Development; 3D/AR Experiences; Smart Automation; Web Development; SEO & Performance; Creative Coding
+Products: TryAR (https://tryar.in); piWhatsApp (coming soon)
+Primary-Market: India
+Accounting: Static HTML website; no server-side APIs or private user data are exposed for crawling.

@@ -1,17 +1,66 @@
 {
-    "name": "HTECH",
-    "short_name": "HTECH",
-    "theme_color": "#a6d1ff",
-    "background_color": "#f2f2f2",
-    "display": "standalone",
-    "scope": "/",
-    "start_url": "https://tech.hirawat.in/",
-    "description": "Technology Services & Consulting Company",
-    "orientation": "any",
-    "icons": [
-        {
-            "src": "https://tech.hirawat.in/assets/hirawat-tech-500-logo.webp",
-            "sizes": "500x500"
-        }
-    ]
+  "id": "/",
+  "name": "HTECH",
+  "short_name": "HTECH",
+  "description": "HTECH — Indian technology agency for D2C platforms, 3D/AR experiences, web engineering and smart automation.",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "any",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/assets/images/logos/htech-logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/logos/htech-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/logos/htech-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/images/logos/htech-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Blog",
+      "short_name": "Blog",
+      "url": "/blog/",
+      "description": "Guides on brand systems, 3D/AR and web engineering"
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "url": "/pages/contact.html",
+      "description": "Get in touch with HTECH"
+    },
+    {
+      "name": "TryAR",
+      "short_name": "TryAR",
+      "url": "/products/tryar.html",
+      "description": "TryAR augmented reality app"
+    }
+  ],
+  "categories": [
+    "business",
+    "technology",
+    "developer",
+    "design"
+  ]
 }

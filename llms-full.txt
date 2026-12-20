@@ -1,0 +1,1550 @@
+# HTECH - Comprehensive Technology Solutions Provider
+
+> HTECH is an Indian technology agency building D2C e-commerce platforms, 3D/AR product experiences, web engineering and smart business automation for brands. This file is the curated LLM/answer-engine index for https://tech.hirawat.in/.
+
+## Company Overview
+- **Name**: HTECH
+- **Location**: India
+- **Website**: https://tech.hirawat.in/
+- **Primary Email**: tech@hirawat.in
+- **Specialized Contact**: contact@tryar.in (3D & AR Solutions)
+- **Phone / WhatsApp**: +91-98303-01891
+- **LinkedIn**: https://www.linkedin.com/company/hirawat-tech
+
+## Canonical Site Index
+- **Home**: https://tech.hirawat.in/
+- **About**: https://tech.hirawat.in/pages/about.html
+- **Contact**: https://tech.hirawat.in/pages/contact.html
+- **Pricing**: https://tech.hirawat.in/pages/pricing.html
+- **TryAR Product**: https://tech.hirawat.in/products/tryar.html
+- **πWhatsApp Product**: https://tech.hirawat.in/products/piwhatsapp.html
+- **Blog**: https://tech.hirawat.in/blog/
+- **Blog Article — YouTube Channel Banner Safe Area**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
+- **RSS Feed**: https://tech.hirawat.in/feed.xml
+- **JSON Feed**: https://tech.hirawat.in/feed.json
+- **Full LLM Corpus**: https://tech.hirawat.in/llms-full.txt
+- **Brand Facts**: https://tech.hirawat.in/brand.txt
+- **AI Usage Preferences**: https://tech.hirawat.in/ai.txt
+- **Sitemap**: https://tech.hirawat.in/sitemap.xml
+- **Privacy Policy**: https://tech.hirawat.in/pages/privacy.html
+- **Terms of Service**: https://tech.hirawat.in/pages/terms.html
+- **Cookie Policy**: https://tech.hirawat.in/pages/cookies.html
+- **Refund Policy**: https://tech.hirawat.in/pages/refund.html
+
+## Mission Statement
+Leading Indian technology agency transforming D2C (Direct-to-Consumer) brands through innovative solutions, cutting-edge 3D/AR experiences, social media effect creation, and intelligent automation systems.
+
+## Core Service Categories
+
+### 1. D2C & E-Commerce Platform Development
+**Specialization**: Custom Shopify & WooCommerce solutions with mobile-first design approach
+- **Custom Platform Development**: Shopify, WooCommerce, custom e-commerce solutions
+- **Mobile-First Design**: Responsive, optimized user experiences
+- **Payment Gateway Integration**: Secure, multi-payment options
+- **Personalized Product Recommendations**: AI-driven customer experience
+- **Subscription Management Systems**: Automated recurring billing
+- **Customer Portal Development**: Self-service customer management
+- **Automated Email Marketing**: Integrated marketing automation
+- **Performance Optimization**: Speed and conversion optimization
+
+**Proven Results**:
+- 300% increase in online sales for skincare D2C platform
+- 85% customer retention rate achievements
+- 250% sales boost through mobile-first design implementations
+- 50% growth in subscription base for clients
+
+### 2. 3D/AR Experiences & Visualization
+**Specialization**: Interactive product visualization, AR try-on experiences, virtual showrooms
+- **3D Product Configurators**: Real-time customization tools
+- **AR Try-On Experiences**: Virtual product testing
+- **Interactive Product Visualization**: 360-degree product views
+- **Virtual Showrooms**: Immersive shopping environments
+- **AR Furniture Placement**: Room visualization tools
+- **3D Asset Creation**: Custom modeling and texturing
+- **WebGL Integration**: Browser-based 3D experiences
+- **Mobile AR Applications**: iOS/Android AR solutions
+
+**Proven Results**:
+- 40% increase in customer engagement
+- 25% boost in conversion rates
+- 60% reduction in product returns
+- 50% decrease in return rates for furniture clients
+
+### 3. Smart Automation & Business Intelligence
+**Specialization**: Workflow automation, AI-powered chatbots, intelligent business solutions
+- **Workflow Automation**: End-to-end process optimization
+- **Custom Triggers and Actions**: Event-driven automation
+- **Third-Party Tool Integration**: Seamless system connectivity
+- **Real-Time Analytics Dashboards**: Business intelligence solutions
+- **Role-Based Access Control**: Secure automation systems
+- **Inventory Management Automation**: Smart stock control
+- **Customer Service Automation**: AI-powered support systems
+- **Business Process Optimization**: Efficiency improvement solutions
+
+**Proven Results**:
+- 70% reduction in manual tasks
+- 35% operational cost reduction
+- 3x faster business scaling
+- Improved data-driven decision making
+
+### 4. WooCommerce Theme Development & Customization
+**Specialization**: High-performance, conversion-optimized WooCommerce themes and plugins
+- **Custom Theme Development**: Tailored WordPress/WooCommerce themes
+- **Performance Optimization**: Lightning-fast loading speeds
+- **Mobile Responsiveness**: Flawless mobile shopping experience
+- **Custom Plugin Development**: Specific functionality requirements
+- **Payment Gateway Integration**: Multi-currency and payment processor support
+- **SEO Optimization**: Built-in search engine optimization
+- **Inventory Management**: Real-time stock tracking and automation
+- **Customer Reviews & Ratings**: Enhanced social proof features
+
+**Proven Results**:
+- 45% improvement in page load times
+- 35% increase in mobile conversion rates
+- 60% faster checkout process
+- 40% improvement in customer satisfaction scores
+
+### 5. Shopify App Development
+**Specialization**: Custom Shopify apps for enhanced store functionality and merchant efficiency
+- **Custom App Development**: Tailored solutions for Shopify ecosystem
+- **API Integration**: Seamless third-party service connectivity
+- **Admin Dashboard Features**: Merchant-friendly control panels
+- **Workflow Automation**: Automated order and fulfillment processes
+- **Customer Data Enrichment**: Advanced customer analytics and insights
+- **Inventory Synchronization**: Multi-channel inventory management
+- **Marketing Automation Tools**: Campaign management and optimization
+- **Performance Analytics**: Real-time store performance metrics
+
+**Proven Results**:
+- 50% reduction in manual order processing
+- 30% increase in repeat purchase rates
+- 25% improvement in operational efficiency
+- 65% faster time to market for new features
+
+### 6. Social Media Effects Development (Snapchat & YouTube)
+**Specialization**: Engaging AR filters and effects for social media platforms
+- **Snapchat Effects (Lenses)**: Interactive branded filters and augmented reality experiences
+  * Face Recognition Filters
+  * Virtual Try-On Experiences
+  * Branded Promotional Filters
+  * Interactive Gaming Effects
+  * Animation & Face Morphing
+  * Custom Branded Experiences
+- **YouTube Effects & Creative Studio**: Professional effects and visual enhancements
+  * Custom Intro/Outro Templates
+  * Lower Third Graphics
+  * Transition Effects
+  * Green Screen Integration
+  * Analytics-Driven Performance Optimization
+  * Multi-Format Effect Adaptation
+- **Cross-Platform Effects**: Optimized for maximum reach
+  * Platform-Specific Customization
+  * Performance Testing & Optimization
+  * User Engagement Tracking
+  * Viral-Ready Design Strategies
+
+**Proven Results**:
+- 120% increase in social media engagement
+- 85% completion rate on branded filters
+- 200% improvement in social shares
+- 45% increase in brand awareness through effects
+
+## Blog & Resources
+- **Blog**: https://tech.hirawat.in/blog/
+- **YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
+  * Covers YouTube channel banner dimensions (2560 × 1440 upload, 1544 × 423 all-device safe area, 1235 × 338 at the 2048 × 1152 reference size), an HTML-to-image render workflow, 150 × 150 video watermark setup, and the profile description, links and contact fields brands usually leave blank.
+
+## Featured Products & Solutions
+
+### TryAR Platform (tryar.in)
+- **Description**: AR/3D visualization platform for immersive product experiences
+- **Features**: Interactive 3D models, AR placement, real-time customization, mobile-optimized
+- **Industries**: Fashion, furniture, jewelry, luggage, skincare, beauty
+- **Performance**: Average 35% conversion lift, 25% engagement increase
+
+### WooCommerce Theme Suite
+- **Description**: Production-ready, high-conversion WooCommerce themes
+- **Features**: Mobile-first design, performance optimization, SEO-ready, plug-and-play setup
+- **Target Markets**: D2C brands, small to medium enterprises, premium retailers
+- **Performance**: 40% faster checkout, 45% page speed improvement
+
+### Shopify App Marketplace Solutions
+- **Description**: Custom-built apps extending Shopify store capabilities
+- **Available Apps**:
+  * **Order Management Pro**: Advanced order routing and fulfillment automation
+  * **Analytics Dashboard**: Real-time business intelligence for store owners
+  * **Inventory Sync Manager**: Multi-channel inventory synchronization
+  * **Customer Loyalty Engine**: Retention-focused rewards and loyalty programs
+- **Performance**: 50% operational efficiency gain, 30% repeat purchase increase
+
+### Snapchat Effects Builder
+- **Description**: Custom AR filter creation service for Snapchat
+- **Features**: Face tracking, object recognition, branded experiences, engagement analytics
+- **Use Cases**: Product launches, promotional campaigns, brand awareness, viral marketing
+- **Track Record**: 85%+ filter completion rates, 120% engagement increase
+
+### YouTube Effects Creator Suite
+- **Description**: Professional effects and graphics for YouTube content creators
+- **Features**: Template library, custom animations, green screen effects, analytics integration
+- **Use Cases**: Gaming channels, educational content, product reviews, branded content
+- **Performance**: 45% increase in click-through rates, 60% watch time improvement
+
+### πWhatsApp (Coming Soon)
+- **Description**: Personalized WhatsApp invitation and messaging system
+- **Features**: Custom messaging automation, personalized outreach, conversion tracking
+
+## Portfolio Highlights
+
+### Recent Projects (2022-2026)
+
+#### 2026 Projects
+1. **YouTube Effects Suite Deployment** (Q1 2026)
+   - Custom effects templates for beauty and lifestyle creators
+   - 200+ templates distributed, 8M+ video views, 60% watch time increase
+
+2. **Snapchat Lens Campaign (Fashion Brand)** (Q1 2026)
+   - Interactive virtual try-on filter with real-time color customization
+   - 500K+ lens views, 120% engagement above industry average, 8.5 million impressions
+
+#### 2024 Projects
+1. **Luggage 3D Configurator** (2024)
+   - Interactive 3D customization with real-time band and color selection
+   - 40% engagement increase, 25% conversion boost, 60% return reduction
+
+2. **Skincare D2C Platform** (2024)
+   - Complete e-commerce solution with skin analysis and personalized recommendations
+   - 300% sales increase, 85% retention rate, 50% subscription growth
+
+3. **WooCommerce Premium Theme Suite** (2024)
+   - Multi-store theme template system with advanced customization
+   - 45 stores deployed, 45% average page speed improvement, 35% mobile conversion lift
+
+4. **Shopify App Integration Project** (2024)
+   - Custom inventory sync and order management app
+   - 200+ merchants onboarded, 50% manual task reduction, $1.2M in collective sales increase
+
+#### 2023 Projects
+1. **Business Automation Suite** (2023)
+   - Comprehensive workflow automation with analytics
+   - 70% manual task reduction, improved operational efficiency
+
+2. **Furniture AR Viewer** (2023)
+   - AR application for furniture visualization in real spaces
+   - 50% return reduction, increased customer confidence
+
+3. **Snapchat Beauty Filter Campaign** (2023)
+   - Branded AR makeup try-on lens
+   - 1M+ lens views, 90% engagement rate, 40% conversion to website
+
+#### 2022 Projects
+1. **Fashion D2C Store** (2022)
+   - Modern e-commerce platform with personalized feeds
+   - 200% sales increase, high customer satisfaction
+
+2. **Analytics Dashboard** (2022)
+   - Real-time business insights with customizable widgets
+   - Faster decision making, improved business visibility
+
+## Technology Stack
+
+### Frontend Technologies
+- **HTML5**: Semantic markup with accessibility compliance
+- **CSS3**: Custom styles with Tailwind CSS framework
+- **JavaScript**: Vanilla JS with Alpine.js for reactive components
+- **TypeScript**: Type-safe JavaScript development
+- **Fonts**: Google Fonts (Alata, Material Symbols)
+- **Icons**: Font Awesome, Material Symbols
+
+### Frameworks & Libraries
+- **Tailwind CSS**: Utility-first CSS framework
+- **Alpine.js**: Lightweight reactive framework
+- **React**: Modern UI library for complex applications
+- **Vue.js**: Progressive JavaScript framework
+- **Next.js**: React-based full-stack framework
+- **ApexCharts**: Data visualization library
+- **Three.js/WebGL**: 3D graphics and AR experiences
+
+### E-Commerce & Platform Technologies
+- **Shopify**: E-commerce platform development and app ecosystem
+  * Custom theme development
+  * Liquid templating
+  * REST & GraphQL APIs
+  * App development and submission
+- **WooCommerce**: WordPress-based e-commerce
+  * Custom theme creation
+  * Plugin development
+  * WooCommerce REST API
+  * Performance optimization
+- **WordPress**: CMS foundation for WooCommerce
+
+### 3D/AR & Effect Development
+- **Unity**: Cross-platform 3D development
+- **Unreal Engine**: High-fidelity 3D experiences
+- **ARCore**: Android AR development
+- **ARKit**: iOS AR development
+- **WebGL/Babylon.js**: Browser-based 3D rendering
+- **Snapchat Lens Studio**: Professional AR effect creation
+- **YouTube Studio Creator Tools**: Video effects and graphics
+- **Spline**: 3D design and animation platform
+
+### Backend & Server Technologies
+- **Node.js**: Server-side JavaScript
+- **Python**: Flask, Django, FastAPI
+- **PHP**: WordPress and WooCommerce backend
+- **MongoDB**: NoSQL database solutions
+- **PostgreSQL**: Relational database management
+- **Firebase**: Backend-as-a-service solutions
+
+### Cloud & DevOps
+- **AWS**: Amazon Web Services (EC2, S3, Lambda, RDS)
+- **Google Cloud**: Cloud infrastructure and services
+- **Microsoft Azure**: Cloud computing platform
+- **Docker**: Containerization
+- **Kubernetes**: Container orchestration
+- **CI/CD**: GitHub Actions, Jenkins, GitLab CI
+- **Hosting**: Vercel, Netlify, Heroku
+
+### AI/ML Technologies
+- **TensorFlow**: Machine learning framework
+- **PyTorch**: Deep learning platform
+- **OpenCV**: Computer vision library
+- **Scikit-learn**: Machine learning library
+- **Keras**: Deep learning API
+- **Pandas**: Data manipulation and analysis
+- **Streamlit**: Data science applications
+- **YOLO**: Real-time object detection for AR features
+
+### Python Ecosystem & Specializations
+- **Streamlit Framework Specialization**:
+  * Interactive Web Application Development
+  * Data Science Dashboard Creation
+  * Machine Learning Model Visualization
+  * Rapid Prototyping
+  * Enterprise-Grade Streamlit Solutions
+- **Flask**: Lightweight web framework
+- **Django**: Full-featured web framework
+- **FastAPI**: Modern async web framework
+- **Pandas**: Data analysis library
+- **NumPy**: Numerical computing
+- **Matplotlib**: Data visualization
+
+### Additional Technologies & Tools
+- **Git**: Version control system
+- **GitHub Enterprise**: Code collaboration platform
+- **Mixed Reality Development**: Spatial computing solutions
+- **Interactive Spatial Computing**: Advanced AR/VR experiences
+- **Natural Language Processing**: Text analysis and processing
+- **Predictive Analytics**: Data-driven forecasting
+- **Image Processing**: Computer vision for social media filters
+- **Real-Time Video Processing**: Streaming and effect rendering
+- **Intelligent Decision Support Systems**: AI-powered business intelligence
+- **Machine Learning Automation**: Automated ML workflows
+
+## Client Success Stories & Testimonials
+
+### Quantified Results
+- **Rajesh Sharma, CEO StyleCraft India**: "40% conversion rate increase with 3D configurator"
+- **Priya Kapoor, Founder EcoBeauty**: "35% operational cost reduction, 3x scaling"
+- **Arjun Mehta, Co-founder FitGear Pro**: "250% sales boost with mobile-first design"
+- **Sneha Gupta, Director Luxe Ornaments**: "60% return rate reduction with AR try-on"
+- **Vikram Thakur, Founder GlowNaturals**: "180% customer engagement increase"
+- **Neha Khanna, Operations Head TechHome**: "Perfect inventory automation solution"
+- **Ananya Singh, Beauty Influencer**: "My Snapchat filter reached 500K views in 2 weeks"
+- **Sarthak Patel, YouTube Creator**: "45% increase in video engagement with custom effects"
+
+### Client Portfolio Includes
+- AppleTech Soft
+- Avalanche
+- AWS
+- Fidelity Investment
+- Fuzo
+- GulpData
+- Jito Youth
+- Jugni Lifestyle
+- Kairos Spark
+- KyzaIndia
+- RawRx
+- SeeMore Data
+- Snowflake
+- Souf and School
+- Truelty
+- Zeminix UK
+
+## Industry Applications
+- **Fashion & Apparel**: AR try-on, size visualization, style recommendations, Snapchat try-on filters
+- **Furniture & Home Decor**: Room placement, 3D configuration, material selection
+- **Beauty & Skincare**: Personalized recommendations, virtual try-on, Snapchat makeup filters, YouTube beauty tutorials with effects
+- **Jewelry & Accessories**: AR fitting, customization, luxury experiences
+- **Luggage & Travel**: 3D configuration, material selection, personalization
+- **E-Commerce Platforms**: Custom WooCommerce themes, Shopify apps, automation, analytics
+- **Business Operations**: Workflow automation, analytics, process optimization
+- **Social Media & Content Creation**: Snapchat effects, YouTube graphics, viral marketing campaigns
+- **Influencer Marketing**: Custom branded filters and effects for social reach
+
+## Competitive Advantages
+- **Proven Track Record**: Consistent delivery of measurable results across 100+ projects
+- **Full-Stack Expertise**: End-to-end solution development from ideation to deployment
+- **Innovation Focus**: Cutting-edge technology integration including AR, AI, and social media
+- **Multi-Platform Excellence**: Expertise in Shopify, WooCommerce, Snapchat, YouTube ecosystems
+- **Mobile-First Approach**: Optimized for modern user behavior and mobile commerce
+- **Scalable Solutions**: Built for growth and expansion without technical debt
+- **Data-Driven Results**: Analytics-backed performance improvements with measurable ROI
+- **Industry Specialization**: Deep D2C market understanding and social commerce expertise
+- **Cost-Effective**: Significant ROI for clients through efficiency and automation
+- **Rapid Development**: Agile methodology enabling faster time-to-market
+- **Social Media Savvy**: Understanding of viral mechanics and engagement optimization
+- **Ongoing Support**: Comprehensive maintenance, updates, and optimization
+
+## Service Delivery Model
+- **Consultation**: Technology strategy and solution architecture
+- **Discovery**: Market research, competitive analysis, and requirement gathering
+- **Design**: User experience, interface design, and creative direction
+- **Development**: Custom solution implementation with quality code
+- **Testing**: QA, performance testing, security audits, and optimization
+- **Deployment**: Production launch, monitoring, and optimization
+- **Support**: 24/7 maintenance, bug fixes, and continuous improvements
+
+## Specialized Service Packages
+
+### E-Commerce Excellence Package
+- WooCommerce theme development or Shopify store setup
+- Performance optimization and SEO
+- Payment and inventory integration
+- Monthly analytics and optimization reports
+
+### Social Media Growth Package
+- Snapchat lens/filter creation (3 custom filters)
+- YouTube effects suite (5 template designs)
+- Performance tracking and analytics
+- Quarterly campaign optimization
+
+### Automation & Integration Package
+- Workflow mapping and optimization
+- Custom Shopify app development or WooCommerce plugin
+- Third-party tool integration (CRM, email, analytics)
+- 30-day post-launch support
+
+### Full-Stack D2C Transformation
+- Complete platform assessment and strategy
+- E-commerce platform (Shopify or WooCommerce custom)
+- 3D/AR product experiences
+- Social media marketing effects
+- Business automation suite
+- 90-day optimization and scaling
+
+## Geographic Reach
+- **Primary Market**: India
+- **Service Delivery**: Global remote capabilities
+- **Time Zone**: IST (UTC+5:30)
+- **Languages**: English, Hindi
+- **Global Client Base**: US, UK, Canada, Australia, SE Asia, Middle East
+
+## Compliance & Standards
+- **Data Privacy**: GDPR, CCPA, and local privacy regulation compliance
+- **Security**: Industry-standard security practices, PCI DSS compliance for e-commerce
+- **Accessibility**: WCAG 2.1 compliance for web applications
+- **Quality Assurance**: Comprehensive testing protocols, automated testing
+- **Performance**: Optimized for speed and scalability, Core Web Vitals optimization
+- **SEO**: Search engine optimization best practices
+- **Accessibility**: Mobile-first, inclusive design principles
+
+## Awards & Recognitions
+- Multiple industry awards for innovative e-commerce solutions
+- Featured in tech publications for AR/3D innovations
+- Recognized for D2C transformation success stories
+- Trusted partner for enterprise-scale projects
+
+---
+
+**Last Updated**: December 2026
+
+This comprehensive overview provides LLM models, business partners, and prospective clients with detailed information about HTECH's complete service offerings, proven results, team expertise, technological capabilities, and industry-leading solutions across e-commerce, 3D/AR, social media effects, and business automation.
+
+
+---
+
+# Full Website Content
+
+This appendix embeds the full text of the primary pages and the published article so answer engines and LLM agents can answer without extra fetches. Canonical URLs remain the source of truth.
+
+
+
+## Blog Index
+
+Canonical URL: https://tech.hirawat.in/blog/
+
+[![TryAR Labs YouTube channel banner with the headline 3D print cost estimator and estimator.tryar.in URL](https://tech.hirawat.in/assets/images/blog/youtube-channel-banner-tryar-labs.webp)](https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/)
+
+Brand systems
+19 December 2026
+·
+8 min read
+
+### [YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel](https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/)
+
+We filled every empty section of a YouTube Studio profile in one
+sitting. Here are the exact banner and safe-area dimensions, a
+reproducible HTML-to-image render command, the watermark setup
+and the profile fields most channels leave blank.
+
+[Read the article →](https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/)
+
+
+## Blog Article — YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel
+
+Canonical URL: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
+
+Brand systems · Behind the build
+
+# YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel
+
+The channel already had a name, a handle, a profile picture and two
+videos. It still looked unfinished because five profile fields were
+blank. Here are the exact dimensions, the HTML-to-image workflow,
+and the small details that made the profile hold together on every
+screen.
+
+**HTECH** Editorial
+
+19 December 2026
+
+8 min read
+
+Brand systems
+
+![TryAR Labs YouTube channel banner with the headline 3D print cost estimator, the TryAR Labs logo and the URL estimator.tryar.in](https://tech.hirawat.in/assets/images/blog/youtube-channel-banner-tryar-labs.webp)
+
+The published TryAR Labs channel banner. Everything that must
+survive mobile and desktop crops sits inside the centre
+1544 × 423 px safe area; the isometric cube clusters live in the
+outer wings.
+
+A YouTube channel profile is a landing page, not a settings
+screen. When someone clicks through from a short or a search
+result, the banner, description, links and contact field answer
+three questions before a single video plays: who is this, what
+do they make, and where do I go next.
+
+We recently set up the
+[TryAR Labs](https://www.youtube.com/@TryARLabs)
+channel for our 3D printing and AR tools. Name, handle, profile
+picture and two uploads were already in place. The banner,
+description, links, contact email and video watermark were
+empty. Filling them took one focused session; the useful part
+was how many decisions came straight from Studio's crop
+rectangles rather than taste.
+
+## The only numbers you need
+
+YouTube Studio asks for a banner of at least
+**2048 × 1152 px** and no more than 6 MB. When we
+opened the upload crop dialog, it recommended an image of at
+least **2560 × 1440 px** for the best results, so
+we rendered the final asset at 2560 × 1440 px. The upload was
+still comfortably under the file limit at about 1.5 MB.
+
+The crop dialog is the real specification. It overlays three
+rectangles on the uploaded artwork:
+
+- **Viewable on TV** covers the full canvas. You
+  can treat this as the poster view.
+- **Viewable on desktop** is a horizontal strip
+  across the full width. At 2560 × 1440 px, that strip is
+  roughly **2560 × 423 px**.
+- **Viewable on all devices** is the centred box
+  inside that strip. At 2560 × 1440 px it works out to
+  **1544 × 423 px**, the same ratio as
+  **1235 × 338 px** in a 2048 × 1152 px upload.
+
+Banner upload
+2560 × 1440 px
+PNG or JPG, under 6 MB
+
+All-device safe area
+1544 × 423 px
+centred; 1235 × 338 px at the 2048 × 1152 reference size
+
+Desktop strip
+2560 × 423 px
+full width, vertically centred
+
+Video watermark
+150 × 150 px
+transparent PNG, under 1 MB
+
+![Diagram of a 2560 by 1440 pixel YouTube banner showing the full TV canvas, the 2560 by 423 desktop strip and the centred 1544 by 423 all-device safe area](https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-areas.svg)
+
+The three visibility zones Studio shows in its crop dialog.
+Design the full canvas, but keep every critical element inside
+the amber safe area.
+
+A common mistake is designing a 16:9 poster and assuming viewers
+will see all of it. On phones, everything above and below the
+centre strip disappears. Put the logo, headline and call to
+action inside the safe area and treat the rest as stage
+dressing.
+
+**Small margin, big difference.** Our first draft
+placed the circular logo flush against the left edge of the
+safe area. The logo itself fit, but its soft shadow touched
+the crop line. Adding 24 px of inner padding and reducing the
+logo from 228 px to 216 px gave the mark breathing room in
+every preview.
+
+## What we put inside the safe area
+
+The channel's first two videos were about MakerWorld Estimator,
+so the banner leads with that product rather than a generic lab
+slogan. The layout is intentionally simple, because a banner has
+seconds to read:
+
+- A circular badge holding the TryAR Labs logo, echoing the
+  channel avatar.
+- A two-line headline in heavy navy type:
+  "3D print cost estimator." with a magenta full stop.
+- One supporting line: "Model links or STL/3MF to client-ready
+  quotes."
+- A navy pill holding the estimator icon and the URL
+  `estimator.tryar.in`, plus a small "by TryAR Labs"
+  sign-off.
+
+Outside the all-device box, two clusters of isometric cubes sit
+in the desktop wings and a faint isometric grid covers the full
+canvas for TV. Those shapes use the orange, magenta, yellow and
+violet from the TryAR Labs logo over a warm ivory background.
+On a phone they are cropped away, which is fine; inside the safe
+area the text never competes with them.
+
+## How we rendered 2560 × 1440 from HTML
+
+We could have assembled the banner in a slide tool or an image
+generator. Both have the same failure mode: text positions drift
+and brand copy gets altered when someone needs a new headline.
+Instead we built a fixed 2048 × 1152 px HTML page with local
+brand fonts and the logo as a local image, then let headless
+Chrome export a crisp 2560 × 1440 px PNG.
+
+Render the banner at 1.25×
+macOS command
+
+```
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+  --headless=new \
+  --disable-gpu \
+  --hide-scrollbars \
+  --no-first-run \
+  --no-default-browser-check \
+  --force-device-scale-factor=1.25 \
+  --window-size=2048,1152 \
+  --virtual-time-budget=3000 \
+  --screenshot=banner-2560.png \
+  "file://$PWD/banner.html"
+```
+
+The layout stays at 2048 × 1152 CSS pixels, and the 1.25 device
+scale factor multiplies both axes to 2560 × 1440 pixels. Text and
+vector shapes render from source at the higher resolution, so
+nothing is upscaled. Fonts are pulled through a local
+`@font-face` rule and the logo is a local file, so
+the render does not depend on the network and is repeatable on
+any machine with Chrome.
+
+For reference, these are the core positioning rules from the
+stylesheet. The safe box is derived directly from the crop
+geometry: the 1236 px box is centred inside a 2048 px canvas, and
+the 338 px band is centred vertically.
+
+Safe-area positioning
+CSS
+
+```
+.band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 407px;
+  height: 338px;
+}
+
+.safe {
+  position: absolute;
+  left: 406px;
+  top: 407px;
+  width: 1236px;
+  height: 338px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+```
+
+We exported a 2048 × 1152 px version first, then noticed the crop
+dialog asking for 2560 × 1440 px. Re-rendering with the scale
+flag above produced the final file in one step without touching
+the layout. If you repeat this, check the file size after export
+and confirm the crop overlay still places your logo and headline
+inside "Viewable on all devices" before clicking Done.
+
+## The watermark is a separate asset
+
+The video watermark is easy to forget because it lives below the
+profile fields. YouTube recommends a 150 × 150 px image under
+1 MB. We used the same TryAR Labs logo inside a transparent
+circular PNG: resize at four times the target size, apply a
+circular mask, then downscale to 150 px for clean anti-aliased
+edges. The final file is 13 KB.
+
+![](https://tech.hirawat.in/assets/images/blog/tryar-labs-watermark-150.png)
+On dark footage
+
+![](https://tech.hirawat.in/assets/images/blog/tryar-labs-watermark-150.png)
+On light footage
+
+Studio gives three display-time choices: End of video, Custom
+start time and Entire video. We selected **Entire
+video** so the mark stays in the player corner for every
+video. Previewing the asset on both dark and light backgrounds
+matters, because a watermark that only works on one surface will
+vanish on half your catalogue.
+
+## The profile fields most channels leave blank
+
+The banner and watermark get the visual attention, but the text
+and link fields do the search and navigation work. Here is what
+we filled and why:
+
+### Description
+
+YouTube allows up to 1000 characters in the channel description;
+ours is 748 characters. It appears in the About section and in
+search results, so we wrote it like a short landing page:
+
+- One opening sentence describing TryAR Labs and what it builds.
+- One paragraph for MakerWorld Estimator that explains the input
+  (model link or STL/3MF) and the output (filament weight, print
+  time, plates, purge, margin) instead of adjectives.
+- One short paragraph for TryAR, the parent 3D/AR product-page
+  tool.
+- Final lines with the calculator URL, the main site URL and a
+  business inquiry email.
+
+### Links
+
+We added five links with short action titles: 3D Print Cost
+Calculator, TryAR: 3D & AR Product Pages, Chrome Extension,
+Firefox Add-on and Support & Help. Before saving, we opened
+every candidate URL. A GitHub repository link we wanted to
+include returned a 404, so it was dropped. A dead link on a
+channel profile costs trust immediately; verify each URL and
+give it a title that names the destination.
+
+### Contact info
+
+The business email field is public in the About section. We set
+it to `contact@tryar.in`, an inbox someone actively
+monitors, rather than a personal address. The contacts section
+sat next to the video watermark upload in Studio, which is how
+the missing watermark came to our attention in the first place.
+
+We left the existing name, handle, profile picture and
+collaborations setting untouched. Studio limits name and handle
+changes to twice in a 14-day window, so there is no reason to
+churn them during a profile cleanup.
+
+## Publish, reload, verify
+
+Editing in Studio does not change the public channel until you
+click **Publish** in the top-right corner. After
+publishing, the Cancel and Publish buttons disabled. We reloaded
+the customization page and read every field back: the
+748-character description, all five title and URL pairs, the
+contact email, the watermark radio set to Entire video, and the
+banner preview were all present.
+
+Public pages can trail Studio by a few minutes while caches
+refresh, so treat the saved Studio state as the source of truth
+and give the public About tab a moment before checking it.
+
+**Our channel profile checklist**
+
+- Logo, headline and call to action sit inside the all-device safe area.
+- Banner exported at 2560 × 1440 px, under 6 MB, checked in Studio's crop overlay.
+- Watermark is a 150 × 150 px transparent PNG, previewed on dark and light footage.
+- Description is under 1000 characters and opens with what you make.
+- Every link URL returns a valid page and has a descriptive title.
+- Contact email is monitored by a human.
+- Published, reloaded, and every field verified.
+
+## What we took away
+
+A channel with uploads and an empty profile wastes the traffic it
+already has. The fix is not a redesign every week; it is a
+small set of assets built to a specification: one banner sized
+for the safe area, one transparent watermark, one description
+that names inputs and outputs, one set of verified links and one
+monitored inbox.
+
+The HTML-to-image pipeline is worth keeping. The same approach
+works for Open Graph covers, conference slides and social
+headers, and it turns brand copy into a versionable file instead
+of a one-off export. Once the layout is right, changing a
+headline or URL is a one-line edit and a fresh render.
+
+Brand systems
+YouTube
+Design workflow
+TryAR Labs
+
+## Need a brand system that survives every screen?
+
+HTECH builds 3D/AR experiences, D2C platforms and automation
+systems. If your product, channel or storefront needs a
+consistent visual system and a repeatable asset pipeline, tell
+us what you are shipping.
+
+[Talk to HTECH →](https://tech.hirawat.in/pages/contact.html)
+
+**Have a product to launch?**
+We design and build 3D/AR product experiences, D2C stores and
+automation tools.
+
+[Start a conversation →](https://tech.hirawat.in/pages/contact.html)
+
+
+## About HTECH
+
+Canonical URL: https://tech.hirawat.in/pages/about.html
+
+# About Us
+
+We're a cutting-edge technology agency from India, specializing in
+transforming D2C brands through innovative 3D/AR experiences and
+intelligent automation solutions.
+
+### Innovation Meets Excellence
+
+Founded with a vision to revolutionize digital commerce, we
+combine cutting-edge technology with creative expertise to
+deliver exceptional results for D2C brands across India and
+beyond.
+
+50+
+
+Projects Delivered
+
+5+
+
+Years Experience
+
+#### Innovation First
+
+Pushing boundaries with latest tech
+
+#### Client Success
+
+Your growth is our priority
+
+#### Quality Delivery
+
+Excellence in every project
+
+![Tech team collaboration modern professional](https://images.unsplash.com/photo-1531297484001-80022131f5a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8dGVjaCUyNTIwdGVhbSUyNTIwY29sbGFib3JhdGlvbiUyNTIwbW9kZXJuJTI1MjBwcm9mZXNzaW9uYWwlMjUyMGJyaWdodHxlbnwxfDB8fHwxNzQ4NTQ3ODIxfDA&ixlib=rb-4.1.0&q=80&w=1080)
+
+## Our Organization Philosophy
+
+At HTECH, we believe in fostering a flat organizational
+structure that promotes direct communication, rapid
+decision-making, and empowers every team member to contribute
+meaningfully to our mission. Our approach eliminates traditional
+hierarchical barriers, encouraging innovation and creativity at
+all levels.
+
+We value transparency, collaboration, and individual ownership.
+Each team member is considered a crucial stakeholder in our
+success, with the autonomy to drive initiatives and the support
+to grow professionally. This structure allows us to remain
+agile, respond quickly to market changes, and maintain the
+innovative edge that our clients expect from us.
+
+## Meet Our Team
+
+###
+
+Loading team data...
+
+No team members found.
+
+[← Back to Home](https://tech.hirawat.in/)
+
+
+## Contact HTECH
+
+Canonical URL: https://tech.hirawat.in/pages/contact.html
+
+## Contact Us
+
+Ready to transform your D2C brand? Let's discuss your project
+and create something amazing together.
+
+### Get Started Today
+
+### Get In Touch
+
+mail
+
+#### Email Us
+
+[contact@tryar.in](mailto:contact@tryar.in)
+
+[tech@hirawat.in](mailto:tech@hirawat.in)
+
+phone
+
+#### WhatsApp Us
+
+[+91 98303 01891](https://wa.me/919830301891)
+
+schedule
+
+#### Business Hours
+
+Mon - Fri:   
+9:00 AM - 7:00 PM
+
+✓
+
+### Message Sent Successfully!
+
+Thank you for reaching out. We'll get back to you within 24
+hours.
+
+
+## Pricing
+
+Canonical URL: https://tech.hirawat.in/pages/pricing.html
+
+# Pricing
+
+**Pricing for Services by HTECH**
+
+Pricing for services will vary based on the type of project & will be
+conveyed to you in the final quotations document.
+
+**Pricing for Products**
+
+Pricing for products are still a work in progress & will be shared ASAP.
+
+
+## TryAR
+
+Canonical URL: https://tech.hirawat.in/products/tryar.html
+
+![TryAR logo](https://tech.hirawat.in/assets/images/logos/tryar-logo.webp)
+
+# Plug & Play Augmented Reality App
+
+Coming Soon
+
+
+## πWhatsApp
+
+Canonical URL: https://tech.hirawat.in/products/piwhatsapp.html
+
+![pi-WhatsApp logo](https://tech.hirawat.in/assets/images/logos/piwhatsapp-logo.webp)
+
+# Personalised Invitation on WhatsApp
+
+Coming Soon
+
+
+## Privacy Policy
+
+Canonical URL: https://tech.hirawat.in/pages/privacy.html
+
+## Privacy Policy
+
+Last updated:
+06 July 2023
+
+This Privacy Policy describes Our policies and procedures on the
+collection, use and disclosure of Your information when You use the
+Service and tells You about Your privacy rights and how the law protects
+You.
+
+We use Your Personal data to provide and improve the Service. By using
+the Service, You agree to the collection and use of information in
+accordance with this Privacy Policy.
+
+## Interpretation and Definitions
+
+### Interpretation
+
+The words of which the initial letter is capitalized have meanings
+defined under the following conditions. The following definitions shall
+have the same meaning regardless of whether they appear in singular or
+in plural.
+
+### Definitions
+
+For the purposes of this Privacy Policy:
+
+- **Account** means a unique account created for You to
+  access our Service or parts of our Service.
+- **Company** (referred to as either 'the
+  Company', 'We', 'Us' or 'Our' in
+  this Agreement) refers to
+  HIRAWATTECH,
+  16, Bonfield Lane.
+- **Cookies** are small files that are placed on Your
+  computer, mobile device or any other device by a website, containing
+  the details of Your browsing history on that website among its many
+  uses.
+- **Country** refers to:
+  West Bengal,
+  India
+- **Device** means any device that can access the Service
+  such as a computer, a cellphone or a digital tablet.
+- **Personal Data** is any information that relates to an
+  identified or identifiable individual.
+- **Service** refers to the Website.
+- **Service Provider** means any natural or legal person
+  who processes the data on behalf of the Company. It refers to
+  third-party companies or individuals employed by the Company to
+  facilitate the Service, to provide the Service on behalf of the
+  Company, to perform services related to the Service or to assist the
+  Company in analyzing how the Service is used.
+- **Third-party Social Media Service** refers to any
+  website or any social network website through which a User can log
+  in or create an account to use the Service.
+- **Usage Data** refers to data collected automatically,
+  either generated by the use of the Service or from the Service
+  infrastructure itself (for example, the duration of a page visit).
+- **Website** refers to
+  HIRAWATTECH, accessible from
+  [tech.hirawat.in](https://tech.hirawat.in)
+- **You** means the individual accessing or using the
+  Service, or the company, or other legal entity on behalf of which
+  such individual is accessing or using the Service, as applicable.
+
+## Collecting and Using Your Personal Data
+
+### Types of Data Collected
+
+### Personal Data
+
+While using Our Service, We may ask You to provide Us with certain
+personally identifiable information that can be used to contact or
+identify You. Personally identifiable information may include, but is
+not limited to:
+
+- Email address
+- First name and last name
+- Phone number
+- Address, State, Province, ZIP/Postal code, City
+- Usage Data
+
+### Usage Data
+
+Usage Data is collected automatically when using the Service.
+
+Usage Data may include information such as Your Device's Internet
+Protocol address (e.g. IP address), browser type, browser version, the
+pages of our Service that You visit, the time and date of Your visit,
+the time spent on those pages, unique device identifiers and other
+diagnostic data.
+
+When You access the Service by or through a mobile device, We may
+collect certain information automatically, including, but not limited
+to, the type of mobile device You use, Your mobile device unique ID, the
+IP address of Your mobile device, Your mobile operating system, the type
+of mobile Internet browser You use, unique device identifiers and other
+diagnostic data.
+
+We may also collect information that Your browser sends whenever You
+visit our Service or when You access the Service by or through a mobile
+device.
+
+### Tracking Technologies and Cookies
+
+We use Cookies and similar tracking technologies to track the activity
+on Our Service and store certain information. Tracking technologies used
+are beacons, tags, and scripts to collect and track information and to
+improve and analyze Our Service. The technologies We use may include:
+
+- **Cookies or Browser Cookies.** A cookie is a small file
+  placed on Your Device. You can instruct Your browser to refuse all
+  Cookies or to indicate when a Cookie is being sent. However, if You do
+  not accept Cookies, You may not be able to use some parts of our
+  Service. Unless you have adjusted Your browser setting so that it will
+  refuse Cookies, our Service may use Cookies.
+- **Flash Cookies.** Certain features of our Service may
+  use local stored objects (or Flash Cookies) to collect and store
+  information about Your preferences or Your activity on our Service.
+  Flash Cookies are not managed by the same browser settings as those
+  used for Browser Cookies. For more information on how You can delete
+  Flash Cookies, please read 'Where can I change the settings for
+  disabling, or deleting local shared objects?' available at
+  <https://helpx.adobe.com/flash-player/kb/disable-local-shared-objects-flash.html#main_Where_can_I_change_the_settings_for_disabling__or_deleting_local_shared_objects_>
+- **Web Beacons.** Certain sections of our Service and our
+  emails may contain small electronic files known as web beacons (also
+  referred to as clear gifs, pixel tags, and single-pixel gifs) that
+  permit the Company, for example, to count users who have visited those
+  pages or opened an email and for other related website statistics (for
+  example, recording the popularity of a certain section and verifying
+  system and server integrity).
+
+Cookies can be 'Persistent' or 'Session' Cookies.
+Persistent Cookies remain on Your personal computer or mobile device
+when You go offline, while Session Cookies are deleted as soon as You
+close Your web browser.
+
+We use both Session and Persistent Cookies for the purposes set out
+below:
+
+- **Necessary / Essential Cookies**
+
+  Type: Session Cookies
+
+  Administered by: Us
+
+  Purpose: These Cookies are essential to provide You with services
+  available through the Website and to enable You to use some of its
+  features. They help to authenticate users and prevent fraudulent use
+  of user accounts. Without these Cookies, the services that You have
+  asked for cannot be provided, and We only use these Cookies to
+  provide You with those services.
+- **Cookies Policy / Notice Acceptance Cookies**
+
+  Type: Persistent Cookies
+
+  Administered by: Us
+
+  Purpose: These Cookies identify if users have accepted the use of
+  cookies on the Website.
+- **Functionality Cookies**
+
+  Type: Persistent Cookies
+
+  Administered by: Us
+
+  Purpose: These Cookies allow us to remember choices You make when
+  You use the Website, such as remembering your login details or
+  language preference. The purpose of these Cookies is to provide You
+  with a more personal experience and to avoid You having to re-enter
+  your preferences every time You use the Website.
+
+For more information about the cookies we use and your choices regarding
+cookies, please visit our Cookies Policy or the Cookies section of our
+Privacy Policy.
+
+### Use of Your Personal Data
+
+The Company may use Personal Data for the following purposes:
+
+- **To provide and maintain our Service**, including to
+  monitor the usage of our Service.
+- **To manage Your Account:** to manage Your registration
+  as a user of the Service. The Personal Data You provide can give You
+  access to different functionalities of the Service that are
+  available to You as a registered user.
+- **For the performance of a contract:** the development,
+  compliance and undertaking of the purchase contract for the
+  products, items or services You have purchased or of any other
+  contract with Us through the Service.
+- **To contact You:** To contact You by email, telephone
+  calls, SMS, or other equivalent forms of electronic communication,
+  such as a mobile application's push notifications regarding
+  updates or informative communications related to the
+  functionalities, products or contracted services, including the
+  security updates, when necessary or reasonable for their
+  implementation.
+- **To provide You** with news, special offers and
+  general information about other goods, services and events which we
+  offer that are similar to those that you have already purchased or
+  enquired about unless You have opted not to receive such
+  information.
+- **To manage Your requests:** To attend and manage Your
+  requests to Us.
+- **For business transfers:** We may use Your information
+  to evaluate or conduct a merger, divestiture, restructuring,
+  reorganization, dissolution, or other sale or transfer of some or
+  all of Our assets, whether as a going concern or as part of
+  bankruptcy, liquidation, or similar proceeding, in which Personal
+  Data held by Us about our Service users is among the assets
+  transferred.
+- **For other purposes**: We may use Your information for
+  other purposes, such as data analysis, identifying usage trends,
+  determining the effectiveness of our promotional campaigns and to
+  evaluate and improve our Service, products, services, marketing and
+  your experience.
+
+We may share Your personal information in the following situations:
+
+- **With Service Providers:** We may share Your personal
+  information with Service Providers to monitor and analyze the use of
+  our Service, to contact You.
+- **For business transfers:** We may share or transfer Your
+  personal information in connection with, or during negotiations of,
+  any merger, sale of Company assets, financing, or acquisition of all
+  or a portion of Our business to another company.
+- **With Affiliates:** We may share Your information with
+  Our affiliates, in which case we will require those affiliates to
+  honor this Privacy Policy. Affiliates include Our parent company and
+  any other subsidiaries, joint venture partners or other companies that
+  We control or that are under common control with Us.
+- **With business partners:** We may share Your information
+  with Our business partners to offer You certain products, services or
+  promotions.
+- **With other users:** when You share personal information
+  or otherwise interact in the public areas with other users, such
+  information may be viewed by all users and may be publicly distributed
+  outside. If You interact with other users or register through a
+  Third-Party Social Media Service, Your contacts on the Third-Party
+  Social Media Service may see Your name, profile, pictures and
+  description of Your activity. Similarly, other users will be able to
+  view descriptions of Your activity, communicate with You and view Your
+  profile.
+- **With Your consent**: We may disclose Your personal
+  information for any other purpose with Your consent.
+
+### Retention of Your Personal Data
+
+The Company will retain Your Personal Data only for as long as is
+necessary for the purposes set out in this Privacy Policy. We will
+retain and use Your Personal Data to the extent necessary to comply with
+our legal obligations (for example, if we are required to retain your
+data to comply with applicable laws), resolve disputes, and enforce our
+legal agreements and policies.
+
+The Company will also retain Usage Data for internal analysis purposes.
+Usage Data is generally retained for a shorter period of time, except
+when this data is used to strengthen the security or to improve the
+functionality of Our Service, or We are legally obligated to retain this
+data for longer time periods.
+
+### Transfer of Your Personal Data
+
+Your information, including Personal Data, is processed at the
+Company's operating offices and in any other places where the
+parties involved in the processing are located. It means that this
+information may be transferred to — and maintained on — computers
+located outside of Your state, province, country or other governmental
+jurisdiction where the data protection laws may differ than those from
+Your jurisdiction.
+
+Your consent to this Privacy Policy followed by Your submission of such
+information represents Your agreement to that transfer.
+
+The Company will take all steps reasonably necessary to ensure that Your
+data is treated securely and in accordance with this Privacy Policy and
+no transfer of Your Personal Data will take place to an organization or
+a country unless there are adequate controls in place including the
+security of Your data and other personal information.
+
+## Disclosure of Your Personal Data
+
+### Business Transactions
+
+If the Company is involved in a merger, acquisition or asset sale, Your
+Personal Data may be transferred. We will provide notice before Your
+Personal Data is transferred and becomes subject to a different Privacy
+Policy.
+
+### Law enforcement
+
+Under certain circumstances, the Company may be required to disclose
+Your Personal Data if required to do so by law or in response to valid
+requests by public authorities (e.g. a court or a government agency).
+
+### Other legal requirements
+
+The Company may disclose Your Personal Data in the good faith belief
+that such action is necessary to:
+
+- Comply with a legal obligation
+- Protect and defend the rights or property of the Company
+- Prevent or investigate possible wrongdoing in connection with the
+  Service
+- Protect the personal safety of Users of the Service or the public
+- Protect against legal liability
+
+### Security of Your Personal Data
+
+The security of Your Personal Data is important to Us, but remember that
+no method of transmission over the Internet, or method of electronic
+storage is 100% secure. While We strive to use commercially acceptable
+means to protect Your Personal Data, We cannot guarantee its absolute
+security.
+
+### Children's Privacy
+
+Our Service does not address anyone under the age of 13. We do not
+knowingly collect personally identifiable information from anyone under
+the age of 13. If You are a parent or guardian and You are aware that
+Your child has provided Us with Personal Data, please contact Us. If We
+become aware that We have collected Personal Data from anyone under the
+age of 13 without verification of parental consent, We take steps to
+remove that information from Our servers.
+
+If We need to rely on consent as a legal basis for processing Your
+information and Your country requires consent from a parent, We may
+require Your parent's consent before We collect and use that
+information.
+
+### Links to Other Websites
+
+Our Service may contain links to other websites that are not operated by
+Us. If You click on a third party link, You will be directed to that
+third party's site. We strongly advise You to review the Privacy
+Policy of every site You visit.
+
+We have no control over and assume no responsibility for the content,
+privacy policies or practices of any third party sites or services.
+
+### Changes to this Privacy Policy
+
+We may update Our Privacy Policy from time to time. We will notify You
+of any changes by posting the new Privacy Policy on this page.
+
+We will let You know via email and/or a prominent notice on Our Service,
+prior to the change becoming effective and update the 'Last
+updated' date at the top of this Privacy Policy.
+
+You are advised to review this Privacy Policy periodically for any
+changes. Changes to this Privacy Policy are effective when they are
+posted on this page.
+
+### Contact Us
+
+If you have any questions about this Privacy Policy, You can contact us:
+
+- By email:
+  tech@hirawat.in
+
+
+## Terms of Service
+
+Canonical URL: https://tech.hirawat.in/pages/terms.html
+
+# Website Terms and Conditions of Use
+
+## 1. Terms
+
+By accessing this Website, accessible from tech.hirawat.in, you are
+agreeing to be bound by these Website Terms and Conditions of Use and
+agree that you are responsible for the agreement with any applicable
+local laws. If you disagree with any of these terms, you are prohibited
+from accessing this site. The materials contained in this Website are
+protected by copyright and trade mark law.
+
+## 2. Use License
+
+Permission is granted to temporarily download one copy of the materials
+on HIRAWATTECH's Website for personal, non-commercial transitory viewing
+only. This is the grant of a license, not a transfer of title, and under
+this license you may not:
+
+- modify or copy the materials;
+- use the materials for any commercial purpose or for any public
+  display;
+- attempt to reverse engineer any software contained on HIRAWATTECH's
+  Website;
+- remove any copyright or other proprietary notations from the
+  materials; or
+- transferring the materials to another person or "mirror" the materials
+  on any other server.
+
+This will let HIRAWATTECH to terminate upon violations of any of these
+restrictions. Upon termination, your viewing right will also be
+terminated and you should destroy any downloaded materials in your
+possession whether it is printed or electronic format.
+
+## 3. Disclaimer
+
+All the materials on HIRAWATTECH's Website are provided "as is".
+HIRAWATTECH makes no warranties, may it be expressed or implied,
+therefore negates all other warranties. Furthermore, HIRAWATTECH does
+not make any representations concerning the accuracy or reliability of
+the use of the materials on its Website or otherwise relating to such
+materials or any sites linked to this Website.
+
+## 4. Limitations
+
+HIRAWATTECH or its suppliers will not be hold accountable for any
+damages that will arise with the use or inability to use the materials
+on HIRAWATTECH's Website, even if HIRAWATTECH or an authorize
+representative of this Website has been notified, orally or written, of
+the possibility of such damage. Some jurisdiction does not allow
+limitations on implied warranties or limitations of liability for
+incidental damages, these limitations may not apply to you.
+
+## 5. Revisions and Errata
+
+The materials appearing on HIRAWATTECH's Website may include technical,
+typographical, or photographic errors. HIRAWATTECH will not promise that
+any of the materials in this Website are accurate, complete, or current.
+HIRAWATTECH may change the materials contained on its Website at any
+time without notice. HIRAWATTECH does not make any commitment to update
+the materials.
+
+## 6. Links
+
+HIRAWATTECH has not reviewed all of the sites linked to its Website and
+is not responsible for the contents of any such linked site. The
+presence of any link does not imply endorsement by HIRAWATTECH of the
+site. The use of any linked website is at the user's own risk.
+
+## 7. Site Terms of Use Modifications
+
+HIRAWATTECH may revise these Terms of Use for its Website at any time
+without prior notice. By using this Website, you are agreeing to be
+bound by the current version of these Terms and Conditions of Use.
+
+## 8. Your Privacy
+
+Please read our Privacy Policy.
+
+## 9. Governing Law
+
+Any claim related to HIRAWATTECH's Website shall be governed by the laws
+of in without regards to its conflict of law provisions.
+
+
+## Cookie Policy
+
+Canonical URL: https://tech.hirawat.in/pages/cookies.html
+
+## Cookie Policy
+
+We use cookies to help improve your experience of our website at
+[piwhatsapp.hirawat.in](https://piwhatsapp.hirawat.in/),
+[tech.hirawat.in](https://tech.hirawat.in/), and any other
+subdomain of hirawat.in. This cookie policy is part of HIRAWATTECH's
+privacy policy. It covers the use of cookies between your device and our
+site.
+
+We also provide basic information on third-party services we may use,
+who may also use cookies as part of their service. This policy does not
+cover their cookies.
+
+If you don’t wish to accept cookies from us, you should instruct your
+browser to refuse cookies from our websites. In such a case, we may be
+unable to provide you with some of your desired content and services.
+
+### What is a cookie?
+
+A cookie is a small piece of data that a website stores on your device
+when you visit. It typically contains information about the website
+itself, a unique identifier that allows the site to recognize your web
+browser when you return, additional data that serves the cookie’s
+purpose, and the lifespan of the cookie itself.
+
+Cookies are used to enable certain features (e.g. logging in), track
+site usage (e.g. analytics), store your user settings (e.g. time zone,
+notification preferences), and to personalize your content (e.g.
+advertising, language).
+
+Cookies set by the website you are visiting are usually referred to as
+first-party cookies. They typically only track your activity on that
+particular site.
+
+Cookies set by other sites and companies (i.e. third parties) are called
+third-party cookies They can be used to track you on other websites that
+use the same third-party service.
+
+### Types of cookies and how we use them
+
+#### Essential cookies
+
+Essential cookies are crucial to your experience of a website, enabling
+core features like user logins, account management, shopping carts, and
+payment processing.
+
+We use essential cookies to enable certain functions on our website.
+
+#### Performance cookies
+
+Performance cookies track how you use a website during your visit.
+Typically, this information is anonymous and aggregated, with
+information tracked across all site users. They help companies
+understand visitor usage patterns, identify and diagnose problems or
+errors their users may encounter, and make better strategic decisions in
+improving their audience’s overall website experience. These cookies may
+be set by the website you’re visiting (first-party) or by third-party
+services. They do not collect personal information about you.
+
+We use performance cookies on our site.
+
+#### Functionality cookies
+
+Functionality cookies are used to collect information about your device
+and any settings you may configure on the website you’re visiting (like
+language and time zone settings). With this information, websites can
+provide you with customized, enhanced, or optimized content and
+services. These cookies may be set by the website you’re visiting
+(first-party) or by third-party services.
+
+We use functionality cookies for selected features on our site.
+
+#### Targeting/advertising cookies
+
+Targeting/advertising cookies help determine what promotional content is
+most relevant and appropriate to you and your interests. Websites may
+use them to deliver targeted advertising or limit the number of times
+you see an advertisement. This helps companies improve the effectiveness
+of their campaigns and the quality of content presented to you. These
+cookies may be set by the website you’re visiting (first-party) or by
+third-party services. Targeting/advertising cookies set by third-parties
+may be used to track you on other websites that use the same third-party
+service.
+
+We use targeting/advertising cookies on our site.
+
+
+## Cancellation and Refund Policy
+
+Canonical URL: https://tech.hirawat.in/pages/refund.html
+
+# Cancellation and Refund Policy
+
+The terms hereof shall constitute HIRAWATTECH (“Company”) cancellation
+and refund policy in relation to the Solutions rendered on the Website
+(“Cancellation and Refund Policy”). Capitalized terms not defined herein
+shall have the meaning ascribed to them in the Terms of Use.
+
+**Cancellation and Refunds by the Company**
+
+Please note that there may be certain orders that we are unable to
+accept and must cancel. We reserve the right, at our sole discretion, to
+refuse or cancel any order for any reason, without any claims or
+liability to pay finance charges or interest on the amount. Some
+situations that may result in your order being canceled include but are
+not limited to inaccuracies or errors in Solutions or pricing
+information, technical or technological problems or problems identified
+in relation to credit / debit fraud. We may also require additional
+verifications or information before accepting any order. We will contact
+you if all or any portion of your order is canceled or if additional
+information is required to accept your order. If your order is cancelled
+by the Company after your credit / debit card has been charged, the said
+amount will be refunded to that credit / debit card account.
+
+**Cancellation by you**
+
+You agree and acknowledge that unless stated otherwise you are not
+entitled to cancel any orders made by you on this Website. In the event
+you subscribe to any Solutions, the same may be cancelled by you one
+month prior to the provision of the Solutions, in such a case you will
+be refunded in the entire amount after deducting any bank charges that
+may have been applicable. Further during a period between one month and
+14 days from when the Solutions are to be provided, if there is a
+cancellation request received, we may at our discretion refund 50% of
+the amount, after deducting any bank charges that may have been
+applicable, to you. A period of 14 days before the Solutions to be
+provided no request for cancelation will not be entertained by the
+Company.
+
+
+---
+
+**Last Updated**: 2026-12-20

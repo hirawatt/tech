@@ -1,0 +1,15 @@
+/* TEAM */
+Company: HTECH (legal name: HIRAWATTECH)
+Role: Technology agency — D2C platforms, 3D/AR experiences, web engineering and smart automation
+Location: India
+Contact: tech@hirawat.in
+Phone: +91-98303-01891
+LinkedIn: https://www.linkedin.com/company/hirawat-tech
+GitHub: https://github.com/hirawat
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript, JSON-LD, Open Graph, RSS, Web App Manifest
+Components: Alpine.js, Tailwind CSS, Font Awesome
+Hosted at: https://tech.hirawat.in/
+Language: English
+Last update: 2026-12-20

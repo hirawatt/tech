@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>HTECH Blog</title>
+    <link>https://tech.hirawat.in/blog/</link>
+    <atom:link href="https://tech.hirawat.in/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation.</description>
+    <language>en-in</language>
+    <lastBuildDate>Sun, 20 Dec 2026 10:00:00 +0530</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 10:00:00 +0530</pubDate>
+    <image>
+      <url>https://tech.hirawat.in/assets/images/logos/htech-logo-512.png</url>
+      <title>HTECH Blog</title>
+      <link>https://tech.hirawat.in/blog/</link>
+      <width>512</width>
+      <height>512</height>
+    </image>
+    <item>
+      <title>YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel</title>
+      <link>https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/</link>
+      <guid isPermaLink="true">https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 +0530</pubDate>
+      <dc:creator>HTECH</dc:creator>
+      <category>Brand systems</category>
+      <description>Exact YouTube banner and safe-area dimensions, a reproducible HTML-to-image render workflow, watermark setup and the profile fields most channels leave blank.</description>
+      <content:encoded><![CDATA[<p>The channel already had a name, a handle, a profile picture and two videos. It still looked unfinished because five profile fields were blank.</p>
+<p>YouTube channel banner dimensions: upload 2560 × 1440 px. The all-device safe area is 1544 × 423 px at the centre, which equals 1235 × 338 px at the 2048 × 1152 reference size. Desktop shows a centred 2560 × 423 px strip; TV shows the full 2560 × 1440 px canvas.</p>
+<p>The article covers the exact numbers, the HTML-to-image render workflow used to build the banner, the separate 150 × 150 px video watermark, and the profile description, links and contact fields most channels leave blank.</p>]]></content:encoded>
+      <enclosure url="https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp" type="image/webp" length="20782"/>
+    </item>
+  </channel>
+</rss>

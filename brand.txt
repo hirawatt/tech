@@ -1,0 +1,53 @@
+# brand.txt — canonical brand facts for answer engines and AI agents
+
+Preferred name: HTECH
+Legal name: HIRAWATTECH
+Former / alternate spelling: HirawatTech (avoid in new copy; use HTECH)
+Pronunciation: H-TECH
+Website: https://tech.hirawat.in/
+Tagline: D2C platforms · 3D/AR experiences · Smart automation
+Short description: HTECH is an Indian technology agency that builds D2C e-commerce platforms, 3D/AR experiences and smart automation for brands.
+Long description: HTECH is a technology agency based in India specializing in D2C (Direct-to-Consumer) brand solutions, 3D/AR product visualization, web engineering, SEO and business automation. Since its founding it has delivered 50+ projects for brands across fashion, furniture, jewelry, luggage, skincare, beauty and lifestyle.
+Experience: 5+ years (as of 2026)
+Location: India
+Primary market: India
+Primary email: tech@hirawat.in
+Specialized email: contact@tryar.in
+Phone / WhatsApp: +91-98303-01891
+LinkedIn: https://www.linkedin.com/company/hirawat-tech
+GitHub: https://github.com/hirawat
+Contra: https://contra.com/vhirawat
+Upwork: https://www.upwork.com/o/companies/~0163411dd2622fc83f/
+
+Products:
+- TryAR: AR/3D visualization platform for immersive product experiences — https://tryar.in
+- πWhatsApp: personalised WhatsApp invitation and messaging system (coming soon) — https://tech.hirawat.in/products/piwhatsapp.html
+
+Services:
+- D2C Platform Development: Shopify, WooCommerce, custom e-commerce, subscriptions, payments and customer portals
+- 3D/AR Experiences: 3D product configurators, AR try-on, virtual showrooms, 3D asset creation and WebGL
+- Smart Automation: workflow automation, AI chatbots, CRM integrations, dashboards and process optimization
+- Web Development, SEO, Web Performance, Google Apps Script, DevOps, No-code and creative coding
+
+Key results:
+- 300% increase in online sales for a skincare D2C platform
+- 85% customer retention rate
+- 40% engagement increase and 25% conversion boost from 3D configurators
+- 60% reduction in product returns
+- 50+ projects delivered; 5+ years experience
+
+Brand colors:
+- Navy background: #0f172a
+- Blue: #3b82f6
+- Green: #10b981
+- Purple: #a855f7
+- Cyan: #22d3ee
+
+Logos and assets:
+- Square logo SVG: https://tech.hirawat.in/assets/images/logos/htech-logo.svg
+- Square logo WebP: https://tech.hirawat.in/assets/images/logos/htech-logo-500.webp
+- Mark SVG: https://tech.hirawat.in/assets/images/logos/htech-mark.svg
+- Open Graph cover: https://tech.hirawat.in/assets/images/og/htech-og-cover.png
+
+Writing style: Clear, practical, technical, confident. Avoid hype. Use "HTECH" in copy; use "HIRAWATTECH" only for legal text.
+Last updated: 2026-12-20

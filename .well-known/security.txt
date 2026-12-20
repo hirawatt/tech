@@ -1,0 +1,5 @@
+Contact: mailto:tech@hirawat.in
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://tech.hirawat.in/.well-known/security.txt
+Policy: https://tech.hirawat.in/pages/privacy.html

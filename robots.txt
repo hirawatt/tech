@@ -1,3 +1,66 @@
+# robots.txt — HTECH (https://tech.hirawat.in)
+# Search engines, AI search engines and answer engines are welcome to crawl,
+# index and cite this site. Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
 User-agent: *
 Allow: /
+
+# Search & AI retrieval crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+# AI training & discovery crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Discovery endpoints
 Sitemap: https://tech.hirawat.in/sitemap.xml
+# LLM index: https://tech.hirawat.in/llms.txt
+# LLM full corpus: https://tech.hirawat.in/llms-full.txt
+# AI usage preferences: https://tech.hirawat.in/ai.txt
+# RSS feed: https://tech.hirawat.in/feed.xml
