@@ -19,6 +19,7 @@
 - **TryAR Product**: https://tech.hirawat.in/products/tryar.html
 - **πWhatsApp Product**: https://tech.hirawat.in/products/piwhatsapp.html
 - **Blog**: https://tech.hirawat.in/blog/
+- **Blog Article — Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist**: https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/
 - **Blog Article — YouTube Channel Banner Safe Area**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
 - **RSS Feed**: https://tech.hirawat.in/feed.xml
 - **JSON Feed**: https://tech.hirawat.in/feed.json
@@ -151,6 +152,8 @@ Leading Indian technology agency transforming D2C (Direct-to-Consumer) brands th
 
 ## Blog & Resources
 - **Blog**: https://tech.hirawat.in/blog/
+- **Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist**: https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/
+  * Cloudflare can run a Next.js site quickly and cheaply, but the CPU bill depends on choices made long before the first deploy. A production checklist covering adapter choice (OpenNext vs vinext), Workers configuration, secrets and build hygiene, Workers Cache, prerendering nested dynamic routes, R2 incremental-cache pruning, prefetch noise, Hyperdrive, observability and WAF hygiene.
 - **YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
   * Covers YouTube channel banner dimensions (2560 × 1440 upload, 1544 × 423 all-device safe area, 1235 × 338 at the 2048 × 1152 reference size), an HTML-to-image render workflow, 150 × 150 video watermark setup, and the profile description, links and contact fields brands usually leave blank.
 

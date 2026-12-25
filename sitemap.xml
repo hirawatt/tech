@@ -43,12 +43,26 @@
   </url>
   <url>
     <loc>https://tech.hirawat.in/blog/</loc>
-    <lastmod>2026-12-20T10:00:00+05:30</lastmod>
+    <lastmod>2026-12-25T10:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp</image:loc>
-      <image:title>YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel</image:title>
+      <image:loc>https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp</image:loc>
+      <image:title>Next.js on Cloudflare Pages &amp; Workers: A Production Deployment Checklist</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/</loc>
+    <lastmod>2026-12-25T10:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp</image:loc>
+      <image:title>Next.js on Cloudflare Pages &amp; Workers: A Production Deployment Checklist</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-architecture.svg</image:loc>
+      <image:title>Next.js on Cloudflare Pages and Workers request path diagram</image:title>
     </image:image>
   </url>
   <url>

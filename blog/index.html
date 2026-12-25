@@ -47,8 +47,8 @@
       src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.14.8/cdn.min.js"
     ></script>
     <!-- SEO / AEO -->
-    <meta name="description" content="Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation for D2C brands and product teams.">
-    <meta name="keywords" content="HTECH blog, YouTube channel branding, 3D AR development, web engineering, automation, D2C brands">
+    <meta name="description" content="Practical guides from the HTECH team on Next.js and Cloudflare Workers, brand systems, 3D/AR, web engineering and automation.">
+    <meta name="keywords" content="HTECH blog, Next.js Cloudflare, Cloudflare Workers, Cloudflare Pages, OpenNext, web engineering, 3D AR development, automation">
     <meta name="author" content="HTECH">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://tech.hirawat.in/blog/">
@@ -67,21 +67,21 @@
     <meta property="og:site_name" content="HTECH">
     <meta property="og:locale" content="en_IN">
     <meta property="og:title" content="Blog - HTECH | 3D/AR, Web Engineering &amp; Brand Systems">
-    <meta property="og:description" content="Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation for D2C brands and product teams.">
+    <meta property="og:description" content="Practical guides from the HTECH team on Next.js and Cloudflare Workers, brand systems, 3D/AR, web engineering and automation.">
     <meta property="og:url" content="https://tech.hirawat.in/blog/">
-    <meta property="og:image" content="https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp">
+    <meta property="og:image" content="https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp">
     <meta property="og:image:type" content="image/webp">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="TryAR Labs YouTube channel banner showing the 3D print cost estimator">
+    <meta property="og:image:alt" content="Next.js on Cloudflare Pages and Workers production deployment checklist cover">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@HirawatTech">
     <meta name="twitter:title" content="Blog - HTECH | 3D/AR, Web Engineering &amp; Brand Systems">
-    <meta name="twitter:description" content="Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation for D2C brands and product teams.">
-    <meta name="twitter:image" content="https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp">
-    <meta name="twitter:image:alt" content="TryAR Labs YouTube channel banner showing the 3D print cost estimator">
+    <meta name="twitter:description" content="Practical guides from the HTECH team on Next.js and Cloudflare Workers, brand systems, 3D/AR, web engineering and automation.">
+    <meta name="twitter:image" content="https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp">
+    <meta name="twitter:image:alt" content="Next.js on Cloudflare Pages and Workers production deployment checklist cover">
 
     <!-- Structured data (JSON-LD) -->
     <script type="application/ld+json">
@@ -190,7 +190,7 @@
       "@type": "Blog",
       "@id": "https://tech.hirawat.in/blog/#blog",
       "name": "HTECH Blog",
-      "description": "Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation.",
+      "description": "Practical guides from the HTECH team on Next.js and Cloudflare Workers, brand systems, 3D/AR, web engineering and automation.",
       "url": "https://tech.hirawat.in/blog/",
       "inLanguage": "en-IN",
       "publisher": {
@@ -200,6 +200,21 @@
         "@id": "https://tech.hirawat.in/#website"
       },
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/#article",
+          "headline": "Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist",
+          "url": "https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/",
+          "datePublished": "2026-12-25T10:00:00+05:30",
+          "dateModified": "2026-12-25T10:00:00+05:30",
+          "author": {
+            "@id": "https://tech.hirawat.in/#organization"
+          },
+          "publisher": {
+            "@id": "https://tech.hirawat.in/#organization"
+          },
+          "image": "https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp"
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/#article",
@@ -222,7 +237,7 @@
       "@id": "https://tech.hirawat.in/blog/#webpage",
       "url": "https://tech.hirawat.in/blog/",
       "name": "Blog - HTECH | 3D/AR, Web Engineering & Brand Systems",
-      "description": "Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation for D2C brands and product teams.",
+      "description": "Practical guides from the HTECH team on Next.js and Cloudflare Workers, brand systems, 3D/AR, web engineering and automation.",
       "isPartOf": {
         "@id": "https://tech.hirawat.in/#website"
       },
@@ -232,10 +247,10 @@
       "inLanguage": "en-IN",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://tech.hirawat.in/assets/images/blog/youtube-banner-safe-area-cover.webp",
+        "url": "https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp",
         "width": 1200,
         "height": 630,
-        "caption": "TryAR Labs YouTube channel banner showing the 3D print cost estimator"
+        "caption": "Next.js on Cloudflare Pages and Workers production deployment checklist cover"
       }
     },
     {
@@ -349,47 +364,92 @@
         <div class="blog-container">
           <div class="blog-section-heading">
             <h2>Latest article</h2>
-            <span>1 published</span>
+            <span>2 published</span>
           </div>
 
           <article class="blog-featured">
             <a
-              aria-label="Read YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel"
+              aria-label="Read Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist"
               class="blog-featured__media"
-              href="/blog/youtube-channel-banner-safe-area/"
+              href="/blog/nextjs-cloudflare-pages-workers/"
             >
               <img
-                alt="TryAR Labs YouTube channel banner with the headline 3D print cost estimator and estimator.tryar.in URL"
+                alt="Illustration titled Deploy Next.js on Cloudflare without burning the CPU budget"
                 fetchpriority="high"
                 height="900"
-                src="/assets/images/blog/youtube-channel-banner-tryar-labs.webp"
+                src="/assets/images/blog/nextjs-cloudflare-pages-workers.webp"
+                style="object-fit: contain; object-position: center; background: #0b1220;"
                 width="1600"
               />
             </a>
             <div class="blog-featured__body">
               <div class="blog-card-meta">
-                <span class="blog-card-tag">Brand systems</span>
-                <time datetime="2026-12-19">19 December 2026</time>
+                <span class="blog-card-tag">Web engineering</span>
+                <time datetime="2026-12-25">25 December 2026</time>
                 <span aria-hidden="true">·</span>
-                <span>8 min read</span>
+                <span>12 min read</span>
               </div>
               <h3>
-                <a href="/blog/youtube-channel-banner-safe-area/">
-                  YouTube Channel Banner Safe Area: Lessons from Building the
-                  TryAR Labs Channel
+                <a href="/blog/nextjs-cloudflare-pages-workers/">
+                  Next.js on Cloudflare Pages &amp; Workers: A Production
+                  Deployment Checklist
                 </a>
               </h3>
               <p>
-                We filled every empty section of a YouTube Studio profile in one
-                sitting. Here are the exact banner and safe-area dimensions, a
-                reproducible HTML-to-image render command, the watermark setup
-                and the profile fields most channels leave blank.
+                Pages or Workers, OpenNext or vinext, edge cache or static
+                params? A practical checklist from a real Next.js 16 migration:
+                Workers Cache, R2 ISR storage, Hyperdrive, secrets, prefetch
+                noise and the CPU guardrails that keep the bill boring.
               </p>
-              <a class="blog-read-link" href="/blog/youtube-channel-banner-safe-area/">
+              <a class="blog-read-link" href="/blog/nextjs-cloudflare-pages-workers/">
                 Read the article <span aria-hidden="true">→</span>
               </a>
             </div>
           </article>
+
+          <div class="blog-section-heading">
+            <h2>More from the journal</h2>
+            <span>Previous articles</span>
+          </div>
+          <div class="blog-post-grid">
+            <article class="blog-post-card">
+              <a
+                aria-label="Read YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel"
+                class="blog-post-card__media"
+                href="/blog/youtube-channel-banner-safe-area/"
+              >
+                <img
+                  alt="TryAR Labs YouTube channel banner with the headline 3D print cost estimator and estimator.tryar.in URL"
+                  height="900"
+                  loading="lazy"
+                  src="/assets/images/blog/youtube-channel-banner-tryar-labs.webp"
+                  width="1600"
+                />
+              </a>
+              <div class="blog-post-card__body">
+                <div class="blog-card-meta">
+                  <span class="blog-card-tag">Brand systems</span>
+                  <time datetime="2026-12-19">19 December 2026</time>
+                  <span aria-hidden="true">·</span>
+                  <span>8 min read</span>
+                </div>
+                <h3>
+                  <a href="/blog/youtube-channel-banner-safe-area/">
+                    YouTube Channel Banner Safe Area: Lessons from Building the
+                    TryAR Labs Channel
+                  </a>
+                </h3>
+                <p>
+                  Exact banner and safe-area dimensions, a reproducible
+                  HTML-to-image render workflow, the watermark setup and the
+                  profile fields most channels leave blank.
+                </p>
+                <a class="blog-read-link" href="/blog/youtube-channel-banner-safe-area/">
+                  Read the article <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          </div>
 
           <div class="blog-section-heading">
             <h2>What we write about</h2>
@@ -405,11 +465,11 @@
               </p>
             </div>
             <div class="blog-topic">
-              <span class="blog-topic__icon" aria-hidden="true"><i class="fas fa-cube"></i></span>
-              <h3>3D/AR &amp; web engineering</h3>
+              <span class="blog-topic__icon" aria-hidden="true"><i class="fas fa-cloud"></i></span>
+              <h3>Next.js &amp; Cloudflare engineering</h3>
               <p>
-                Notes from shipping WebGL viewers, AR product pages, static
-                sites and performance-first frontends.
+                Notes from shipping Next.js apps on Cloudflare Workers, edge
+                caching, image pipelines, 3D/AR and fast static sites.
               </p>
             </div>
             <div class="blog-topic">

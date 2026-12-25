@@ -42,7 +42,7 @@
       "name": "Blog",
       "short_name": "Blog",
       "url": "/blog/",
-      "description": "Guides on brand systems, 3D/AR and web engineering"
+      "description": "Guides on Next.js, Cloudflare Workers, brand systems and web engineering"
     },
     {
       "name": "Contact",

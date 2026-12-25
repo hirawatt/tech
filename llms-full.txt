@@ -19,6 +19,7 @@
 - **TryAR Product**: https://tech.hirawat.in/products/tryar.html
 - **πWhatsApp Product**: https://tech.hirawat.in/products/piwhatsapp.html
 - **Blog**: https://tech.hirawat.in/blog/
+- **Blog Article — Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist**: https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/
 - **Blog Article — YouTube Channel Banner Safe Area**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
 - **RSS Feed**: https://tech.hirawat.in/feed.xml
 - **JSON Feed**: https://tech.hirawat.in/feed.json
@@ -151,6 +152,8 @@ Leading Indian technology agency transforming D2C (Direct-to-Consumer) brands th
 
 ## Blog & Resources
 - **Blog**: https://tech.hirawat.in/blog/
+- **Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist**: https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/
+  * Cloudflare can run a Next.js site quickly and cheaply, but the CPU bill depends on choices made long before the first deploy. A production checklist covering adapter choice (OpenNext vs vinext), Workers configuration, secrets and build hygiene, Workers Cache, prerendering nested dynamic routes, R2 incremental-cache pruning, prefetch noise, Hyperdrive, observability and WAF hygiene.
 - **YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel**: https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
   * Covers YouTube channel banner dimensions (2560 × 1440 upload, 1544 × 423 all-device safe area, 1235 × 338 at the 2048 × 1152 reference size), an HTML-to-image render workflow, 150 × 150 video watermark setup, and the profile description, links and contact fields brands usually leave blank.
 
@@ -473,6 +476,23 @@ This appendix embeds the full text of the primary pages and the published articl
 
 Canonical URL: https://tech.hirawat.in/blog/
 
+[![Illustration titled Deploy Next.js on Cloudflare without burning the CPU budget, showing a request path from browser to Cloudflare edge cache to a Next.js Worker](https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers.webp)](https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/)
+
+Web engineering
+25 December 2026
+·
+12 min read
+
+### [Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist](https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/)
+
+Cloudflare can run a Next.js site quickly and cheaply, but the
+bill and CPU graph depend on choices made long before the first
+deploy. Here is the checklist we wish we had on day one: adapter
+choice, edge caching, static params, R2 build cache, prefetch
+noise and secrets that never leak into the bundle.
+
+[Read the article →](https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/)
+
 [![TryAR Labs YouTube channel banner with the headline 3D print cost estimator and estimator.tryar.in URL](https://tech.hirawat.in/assets/images/blog/youtube-channel-banner-tryar-labs.webp)](https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/)
 
 Brand systems
@@ -488,6 +508,468 @@ reproducible HTML-to-image render command, the watermark setup
 and the profile fields most channels leave blank.
 
 [Read the article →](https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/)
+
+
+## Blog Article — Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist
+
+Canonical URL: https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/
+
+Web engineering · Production checklist
+
+# Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist
+
+Cloudflare can run a Next.js site quickly and cheaply, but the
+bill and CPU graph depend on choices made long before the first
+deploy. Here is the checklist we wish we had on day one: adapter
+choice, edge caching, static params, R2 build cache, prefetch
+noise and secrets that never leak into the bundle.
+
+**HTECH** Editorial
+
+25 December 2026
+
+12 min read
+
+Web engineering
+
+![Illustration titled Deploy Next.js on Cloudflare without burning the CPU budget, showing a request path from browser to Cloudflare edge cache to a Next.js Worker](https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers.webp)
+
+The goal is simple: keep repeat traffic at the edge, keep the
+Worker cold path predictable, and make every deploy leave the
+cache and secrets in a known state.
+
+We recently moved a production Next.js 16 application to
+Cloudflare after running it on a traditional Node host. The
+first deployment worked. Then the free-plan CPU warnings
+started arriving. The migration itself was not the hard part;
+understanding what still invokes a Worker after the page is
+generated, where the build cache goes, and which requests are
+worth paying for changed everything.
+
+This guide is the generic version of that work. It applies to
+content sites, directories, dashboards and storefronts built
+with the App Router. The examples use OpenNext because that is
+what we shipped, but the operational lessons apply whether you
+use OpenNext or Cloudflare's newer recommended adapter, vinext.
+
+## Pages, Workers, and the adapter question
+
+Cloudflare Pages and Workers overlap more than the product names
+suggest. Pages is still a good fit for a static export or a
+mostly prebuilt site with light Pages Functions. For a
+full-stack Next.js app with server components, route handlers,
+middleware, ISR and image optimization, deploy it as a
+**Worker**. That is the path with a clear story for
+the complete Next.js runtime.
+
+As of late 2026, Cloudflare's docs recommend
+**vinext** for new Next.js applications, while
+**OpenNext** remains supported for existing apps.
+If you are starting fresh, evaluate vinext before copying an
+older OpenNext template. If the app already runs on OpenNext,
+the caching, static-generation and deploy hygiene advice below
+is still the right place to start.
+
+**Pick one adapter and verify the version.**
+Next.js 16, the Cloudflare runtime and the adapter all move
+independently. Pin versions, deploy a preview branch and
+check the real runtime — not just `next build` —
+before changing auth or caching.
+
+## Start with a boring Workers config
+
+A small, explicit `wrangler.jsonc` is easier to debug
+than a pile of dashboard toggles. This is the shape we used for
+an OpenNext Worker, with the important parts called out in the
+comments:
+
+wrangler.jsonc
+OpenNext on Workers
+
+```
+{
+  "main": ".open-next/worker.js",
+  "name": "my-next-app",
+  "compatibility_date": "2025-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": { "enabled": true },
+  "cache": {
+    "enabled": true,
+    "cross_version_cache": true
+  },
+  "routes": [
+    { "pattern": "app.example.com", "custom_domain": true }
+  ]
+}
+```
+
+Two fields deserve special attention. First,
+`compatibility_date`: pin a recent date and test
+auth, middleware and Node compatibility against it. Older dates
+can be missing runtime APIs that modern auth libraries expect.
+Second, `cache.enabled` and
+`cross_version_cache`: Workers Cache is the thing
+that lets repeat visits skip the Worker, and cross-version
+caching prevents every deploy from cold-starting the whole edge
+cache.
+
+If you use OpenNext's R2 incremental cache, keep the config
+equally boring:
+
+open-next.config.ts
+R2 incremental cache
+
+```
+import { defineCloudflareConfig } from '@opennextjs/cloudflare';
+import r2IncrementalCache from '@opennextjs/cloudflare/overrides/incremental-cache/r2-incremental-cache';
+
+export default defineCloudflareConfig({
+  incrementalCache: r2IncrementalCache,
+});
+```
+
+Develop with `pnpm dev` (plus the Cloudflare dev
+bindings initializer if you use local bindings), and run
+`pnpm exec opennextjs-cloudflare build`,
+`preview` and `deploy` as separate steps.
+Build once, inspect the output, then deploy that exact artifact.
+
+## Build with prod env, deploy only code
+
+Next.js inlines every `NEXT_PUBLIC_*` value at build
+time. That is convenient for public analytics IDs and site
+metadata, and dangerous for anything private. Keep two rules:
+
+- **Build in production mode with production public
+values.** Use a real secret manager or CI-injected
+environment, not a stale local `.env.production.local`
+copied from another host.
+- **Do not upload your shell environment as Worker
+vars.** Stash `.env*` files while deploying,
+or run the deploy command in a clean environment. Runtime
+secrets belong in Worker secrets, synced separately from the
+same source of truth.
+
+If the app uses Auth.js, `AUTH_URL` must be set
+correctly before the build. Cookie naming can differ between
+middleware and route-handler bundles when the URL is inferred
+at runtime; a build-time URL avoids the mysterious redirect
+loop. More generally, search the generated bundle for
+`[SENSITIVE]` or placeholder strings before you ship.
+
+**Use GitHub OIDC + short-lived cloud credentials.**
+We store no long-lived Cloudflare token in the repository.
+CI authenticates to the secret manager with OIDC, injects
+production env for the build, deploys with a narrowly scoped
+token, then syncs runtime secrets with
+`wrangler secret bulk`.
+
+One more deploy-hygiene item: the R2 incremental cache grows by
+build generation. Every build writes a new
+`incremental-cache/<buildId>/` prefix and the
+previous generations are not deleted automatically. A large
+site can easily add 1 GB or more per deploy. Add a post-deploy
+step that finds the current build ID in `.open-next/cache`
+and deletes every other generation. Dry-run by default, delete
+only after a successful deploy.
+
+## Prerender everything you can, including nested routes
+
+On Workers, the cheapest request is the one that never runs.
+The second cheapest is a static page served from the incremental
+cache. Start by setting your app's static-optimization switches
+for photo, article, product and category routes, then add
+`generateStaticParams` wherever a dynamic segment
+maps to a known set of public records.
+
+A common blind spot is the nested detail route. Teams prerender
+`/category/[category]` but leave
+`/category/[category]/[item]` fully dynamic. In our
+case, four category-detail families were rendering on every
+edge miss at roughly 0.5–1.1 seconds of CPU each. Generating
+every public category/item pair at build time added about 320
+static pages and removed those renders from the hot path.
+
+app/[category]/[item]/page.tsx
+Generate every public pair
+
+```
+export async function generateStaticParams() {
+  const items = await getPublishedItems({ limit: 1000 });
+
+  return items.flatMap(({ slug, categories }) =>
+    categories.map(category => ({ category, slug })));
+}
+```
+
+Three details make this safe in production:
+
+- **Cap the fan-out.** Use a named limit such as
+`GENERATE_STATIC_PARAMS_LIMIT = 1000`, and keep the
+fallback route dynamic so records added between deploys still
+render on demand.
+- **Catch data errors.** A build-time database
+hiccup should log and return an empty array for that route
+family rather than failing the entire deployment.
+- **Do not gate reachable URLs on navigation visibility.**
+Hidden categories can still receive direct links and bot
+traffic. If the route is public, prerender it or explicitly
+disable it; don't assume it is unreachable because it is
+missing from the menu.
+
+A child route's `generateStaticParams` can return all
+the dynamic segments for that route, even when the parent
+overview is generated separately. After the build, inspect the
+route table. You should see `●` (SSG) entries for
+every route family you intended to prerender, not
+`ƒ` (dynamic) surprises.
+
+## Make Workers Cache actually cache
+
+Turning on Workers Cache is not enough. The response has to be
+eligible, and the most common accidental bypass is a
+`Set-Cookie` header on a public page. Our auth
+middleware ran on every request and set a CSRF cookie on public
+pages, which made the edge bypass the cache every time. Moving
+authentication to protected paths only changed the picture
+completely: public pages became cacheable and public requests
+stopped paying auth CPU.
+
+Use `cloudflare-cdn-cache-control` in
+`next.config.ts` headers. Cloudflare evaluates it
+ahead of `Cache-Control` and strips it before the
+response reaches the browser. Put the specific
+`no-store` rules after the broad public rules so they
+win:
+
+next.config.ts
+Edge TTLs by route class
+
+```
+async headers() {
+  return [
+    {
+      source: '/:path*',
+      headers: [{
+        key: 'cloudflare-cdn-cache-control',
+        value: 'max-age=3600, stale-while-revalidate=604800',
+      }],
+    },
+    {
+      source: '/api/:path*',
+      headers: [{
+        key: 'cloudflare-cdn-cache-control',
+        value: 'no-store',
+      }],
+    },
+  ];
+}
+```
+
+A practical starting policy is one hour fresh for public pages,
+seven days for images and generated OG assets, and one day for
+feeds and `robots.txt`. Add every sort and alias
+variant that your app exposes; a pattern like
+`/grid/:path*` is easy to forget. Remember that
+`stale-while-revalidate` still invokes the Worker
+once when an entry goes stale. Freshness is what avoids
+invocations entirely.
+
+Public HTML / RSC
+1 h fresh
+SWR 7 days; increase only if slower edit propagation is acceptable
+
+Images / OG routes
+7 days fresh
+Long TTL, versioned URLs or explicit purge on change
+
+Private / admin / API
+no-store
+Listed after public rules so they always override
+
+Across deploys
+cross\_version\_cache
+Keep the edge warm instead of cold-starting every version
+
+This is also the main trade-off to write down for editors:
+cached pages can lag admin changes by the fresh TTL. Either
+purge the Worker cache after edits or keep the TTL short enough
+for the editorial workflow. Zone-level Cache Rules do not
+replace Workers Cache for Worker traffic; configure the Worker
+cache directive and verify `Cf-Cache-Status` on a
+real response.
+
+## Find the hidden requests: prefetch and server actions
+
+Before optimizing rendering, look at the request log. Ours
+showed that **6,431 of 10,532 Worker requests in 24
+hours were `?_rsc=` prefetches** generated by
+Next.js `Link` components visibly entering the
+viewport. They consumed 46% of Worker CPU without a single
+click. A large grid creates one prefetch request per visible
+card — and those requests run through the same Worker and often
+bypass the edge cache because of their query string.
+
+Disable automatic prefetch on dense lists, grids and category
+cards. You can pass `prefetch={false}` to individual
+links, or build a wrapper such as
+`LinkWithStatus` that defaults prefetch off and opt
+in only for high-intent navigation. In our case the prefetch
+volume dropped from 6,431 per day to essentially zero, and the
+total Worker request count fell by more than half.
+
+Then look for repeated work that is not a page view. A
+client-side effect that fires a POST on every load, a logging
+beacon, a session ping or a server action that runs even when
+its backing service is not configured can quietly become your
+second-largest traffic source. Remove it or batch it; every
+extra POST is a full Worker invocation on a free plan.
+
+## Keep data and media off the Worker's hot path
+
+A Next.js Worker is good at rendering and routing, not at holding
+long-lived database connections or doing heavyweight image
+processing. Cloudflare's primitives map well to the usual
+architecture:
+
+Relational data
+Hyperdrive
+Pooled Postgres/MySQL connections from the Worker
+
+Files and uploads
+R2
+S3-style object storage; serve directly or via signed URLs
+
+Images
+Images binding
+Resize/optimize at the edge; watch input limits and variants
+
+Static data
+D1 / KV
+Use for small, low-latency state; not a general queue
+
+With Hyperdrive, create the config in Cloudflare, bind it in
+`wrangler.jsonc`, and pass its connection string to
+your Postgres client. Locally, point the same binding at a dev
+database. For uploads, have the browser PUT directly to R2 with
+a presigned URL where possible; keep image transforms at the
+edge and know the binding's input and output limits before
+building a derivative pipeline on it. In our migration an
+original over the binding's input limit simply fell back to the
+original bytes — plan for that fallback explicitly.
+
+## Measure samples, errors and CPU correctly
+
+Cloudflare's analytics are sampled. If you query
+`events.workersInvocations`, weighting matters:
+`sum(sampleInterval)` gives estimated invocations,
+and `sum(cpuTimeUs * sampleInterval)` gives estimated
+CPU time. Counting rows without the sample weight can make a
+busy day look quiet. Group by `status`,
+`scriptName`, `invocationType` and hour so
+you can separate success, `clientDisconnected` and
+`exceededResources`.
+
+![Diagram showing a browser request reaching the Cloudflare edge, Workers Cache returning hits without invoking the Worker, and cache misses reaching a Next.js Worker with R2 incremental cache and Hyperdrive](/assets/images/blog/nextjs-cloudflare-architecture.svg)
+
+The production topology: edge cache and WAF first, a Next.js
+Worker only on misses or revalidation, R2 for incremental
+output, Hyperdrive for Postgres, and a build pipeline that
+prunes old cache generations.
+
+Workers Logs and Observability are equally useful for the
+*route-level* view. Look for:
+
+- Routes with high average CPU or a long tail of cache misses.
+A route that is fast on the second hit but costs 800 ms on
+the first miss is a prerender candidate.
+- Requests carrying `?_rsc=` or other prefetch
+markers. If they are not user-initiated, they are waste.
+- `exceededResources` events. On the free plan, the
+per-request CPU limit is tiny; if your framework renders on
+demand, move work to build time or upgrade to Workers Paid for
+headroom.
+- Authentication activity on public routes. If auth middleware
+runs before the cache decision, you are paying for it on every
+request and probably bypassing the cache too.
+
+Finally, check the long-term chart after every deploy. In our
+migration the first fix cut requests dramatically but CPU was
+still dominated by nested category-detail renders; prerendering
+those pairs was the change that addressed the remaining hot
+routes.
+
+## Block scanner noise before it reaches the Worker
+
+Public sites attract automated probes for `/.env`,
+`/.git/config`, `/config.json`,
+`/docker-compose.yml`, `/wp-content/...`
+and similar paths. They never need a Next.js render, yet each
+one can consume Worker CPU if it reaches the application.
+Cloudflare's WAF custom rules and Bot Fight Mode sit in front of
+the Worker and return a block/challenge at the edge.
+
+If your automation token only has Workers permissions, WAF
+writes will fail with an insufficient-scope error; ask for a
+narrowly scoped Zone WAF Edit token or add the rule from the
+dashboard. As a fallback, add a short deny list in
+`proxy.ts` for obvious scanner prefixes and return
+an empty 404 before Next.js routing. Keep the rule conservative
+— never block `/.well-known/` or paths your app
+actually serves — and test both a known probe and a normal page
+afterward.
+
+## The production checklist
+
+**Before you point the domain at Cloudflare**
+
+- Choose Pages vs Workers deliberately; for full-stack Next.js use Workers with vinext or OpenNext, pinned and preview-tested.
+- Pin `compatibility_date`, enable `nodejs_compat`, `observability` and Workers Cache.
+- Build with production `NEXT_PUBLIC_*` values; keep secrets out of the bundle and sync Worker secrets separately.
+- Add `generateStaticParams` for every public dynamic route, including nested category/detail pairs; cap fan-out and allow runtime fallback.
+- Move auth off public paths so public responses do not send `Set-Cookie`; set explicit edge TTLs and `no-store` overrides.
+- Disable viewport prefetch on dense lists and remove per-page server actions or pings that do not earn their CPU.
+- Put Postgres behind Hyperdrive, uploads in R2 and image work behind the Images binding with a known fallback.
+- Prune old R2 incremental-cache generations after every successful deploy.
+- Query analytics with sample weights; watch `exceededResources`, prefetch volume and top CPU routes.
+- Block obvious scanner probes at the edge or before Next.js routing; verify normal pages and protected routes after every change.
+
+## What to do first
+
+If you are migrating an existing Next.js app this week, do not
+start by rewriting components for the edge. Start with
+observability: deploy, turn on Workers Logs, and find out which
+requests actually invoke the Worker. In our case the order was
+clear: stop public responses from sending cookies, disable
+prefetch, prerender nested dynamic routes, then prune the R2
+cache. Each step removed a category of work rather than shaving
+milliseconds off a render.
+
+Cloudflare's Workers platform is a strong fit for Next.js when
+the architecture respects its boundaries: static and incremental
+output at the edge, a small Worker for dynamic work, and thin,
+explicit integrations for data and media. Treat the edge cache
+as part of your application design, not an afterthought, and
+the free or low-cost plan can carry a surprisingly large site.
+
+Next.js
+Cloudflare Workers
+Cloudflare Pages
+Web performance
+OpenNext
+
+## Shipping a Next.js app on Cloudflare?
+
+HTECH builds fast web platforms, 3D/AR experiences and
+automation systems. If you want a second pair of eyes on
+your Next.js architecture, caching strategy or Cloudflare
+migration, tell us what you are launching.
+
+[Talk to HTECH →](/pages/contact.html)
 
 
 ## Blog Article — YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel

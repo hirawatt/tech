@@ -50,4 +50,4 @@ Logos and assets:
 - Open Graph cover: https://tech.hirawat.in/assets/images/og/htech-og-cover.png
 
 Writing style: Clear, practical, technical, confident. Avoid hype. Use "HTECH" in copy; use "HIRAWATTECH" only for legal text.
-Last updated: 2026-12-20
+Last updated: 2026-12-25

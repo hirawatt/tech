@@ -5,6 +5,7 @@ https://tech.hirawat.in/pages/pricing.html
 https://tech.hirawat.in/products/tryar.html
 https://tech.hirawat.in/products/piwhatsapp.html
 https://tech.hirawat.in/blog/
+https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/
 https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/
 https://tech.hirawat.in/pages/privacy.html
 https://tech.hirawat.in/pages/cookies.html

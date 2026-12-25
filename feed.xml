@@ -4,10 +4,10 @@
     <title>HTECH Blog</title>
     <link>https://tech.hirawat.in/blog/</link>
     <atom:link href="https://tech.hirawat.in/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation.</description>
+    <description>Practical guides from the HTECH team on Next.js, Cloudflare Workers, brand systems, 3D/AR, web engineering and automation.</description>
     <language>en-in</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:00:00 +0530</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 10:00:00 +0530</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:00:00 +0530</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 10:00:00 +0530</pubDate>
     <image>
       <url>https://tech.hirawat.in/assets/images/logos/htech-logo-512.png</url>
       <title>HTECH Blog</title>
@@ -15,6 +15,19 @@
       <width>512</width>
       <height>512</height>
     </image>
+    <item>
+      <title>Next.js on Cloudflare Pages &amp; Workers: A Production Deployment Checklist</title>
+      <link>https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/</link>
+      <guid isPermaLink="true">https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0530</pubDate>
+      <dc:creator>HTECH</dc:creator>
+      <category>Web engineering</category>
+      <description>Adapter choice, Workers Cache, static params, R2 build cache, secrets and CPU guardrails for shipping Next.js on Cloudflare Pages and Workers.</description>
+      <content:encoded><![CDATA[<p>Cloudflare can run a Next.js site quickly and cheaply, but the CPU bill depends on choices made long before the first deploy. This production checklist covers adapter choice (OpenNext vs vinext), Workers configuration, secrets and build hygiene.</p>
+<p>Learn how Workers Cache works with Next.js, why Set-Cookie bypasses the cache, how to prerender nested dynamic routes with generateStaticParams, and how to cap R2 incremental-cache growth after every deploy.</p>
+<p>The guide also covers cutting viewport prefetch and per-page server actions, moving Postgres and media work to Hyperdrive, R2 and the Images binding, weighting sampled Workers analytics, blocking scanner probes and verifying a production rollout.</p>]]></content:encoded>
+      <enclosure url="https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp" type="image/webp" length="53832"/>
+    </item>
     <item>
       <title>YouTube Channel Banner Safe Area: Lessons from Building the TryAR Labs Channel</title>
       <link>https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/</link>

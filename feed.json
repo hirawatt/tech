@@ -3,7 +3,7 @@
   "title": "HTECH Blog",
   "home_page_url": "https://tech.hirawat.in/blog/",
   "feed_url": "https://tech.hirawat.in/feed.json",
-  "description": "Practical guides from the HTECH team on brand systems, 3D/AR, web engineering and automation.",
+  "description": "Practical guides from the HTECH team on Next.js, Cloudflare Workers, brand systems, 3D/AR, web engineering and automation.",
   "language": "en-IN",
   "authors": [
     {
@@ -14,6 +14,33 @@
   "icon": "https://tech.hirawat.in/assets/images/logos/htech-logo-512.png",
   "favicon": "https://tech.hirawat.in/favicon.svg",
   "items": [
+    {
+      "id": "https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/",
+      "url": "https://tech.hirawat.in/blog/nextjs-cloudflare-pages-workers/",
+      "title": "Next.js on Cloudflare Pages & Workers: A Production Deployment Checklist",
+      "summary": "Adapter choice, Workers Cache, static params, R2 build cache, secrets and CPU guardrails for shipping Next.js on Cloudflare Pages and Workers.",
+      "content_text": "Cloudflare can run a Next.js site quickly and cheaply, but the CPU bill depends on choices made long before the first deploy. This production checklist covers adapter choice (OpenNext vs vinext), Workers configuration, secrets and build hygiene. Learn how Workers Cache works with Next.js, why Set-Cookie bypasses the cache, how to prerender nested dynamic routes with generateStaticParams, and how to cap R2 incremental-cache growth after every deploy. The guide also covers cutting viewport prefetch and per-page server actions, moving Postgres and media work to Hyperdrive, R2 and the Images binding, weighting sampled Workers analytics, blocking scanner probes and verifying a production rollout.",
+      "content_html": "<p>Cloudflare can run a Next.js site quickly and cheaply, but the CPU bill depends on choices made long before the first deploy. This production checklist covers adapter choice (OpenNext vs vinext), Workers configuration, secrets and build hygiene.</p>\n<p>Learn how Workers Cache works with Next.js, why Set-Cookie bypasses the cache, how to prerender nested dynamic routes with generateStaticParams, and how to cap R2 incremental-cache growth after every deploy.</p>\n<p>The guide also covers cutting viewport prefetch and per-page server actions, moving Postgres and media work to Hyperdrive, R2 and the Images binding, weighting sampled Workers analytics, blocking scanner probes and verifying a production rollout.</p>",
+      "date_published": "2026-12-25T10:00:00+05:30",
+      "date_modified": "2026-12-25T10:00:00+05:30",
+      "authors": [
+        {
+          "name": "HTECH",
+          "url": "https://tech.hirawat.in/"
+        }
+      ],
+      "image": "https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp",
+      "banner_image": "https://tech.hirawat.in/assets/images/blog/nextjs-cloudflare-pages-workers-cover.webp",
+      "tags": [
+        "Web engineering",
+        "Next.js",
+        "Cloudflare Workers",
+        "Cloudflare Pages",
+        "OpenNext",
+        "HTECH"
+      ],
+      "language": "en-IN"
+    },
     {
       "id": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/",
       "url": "https://tech.hirawat.in/blog/youtube-channel-banner-safe-area/",

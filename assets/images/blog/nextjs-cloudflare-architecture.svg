@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Next.js on Cloudflare Pages and Workers request path</title>
+  <desc id="desc">A browser requests the Cloudflare edge. If Workers Cache has a fresh response it returns without invoking the Worker. On a miss or stale entry, the Next.js Worker runs using OpenNext or vinext, reads prerendered output from an R2 incremental cache and queries Postgres through Hyperdrive. A CI pipeline builds with production env, deploys assets and cache, then prunes old R2 cache generations.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111c33"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#020617" flood-opacity="0.42"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="780" fill="url(#bg)"/>
+  <rect width="1200" height="780" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="60" y="62" fill="#f8fafc" font-size="28" font-weight="700">Next.js on Cloudflare: what runs where</text>
+  <text x="60" y="94" fill="#94a3b8" font-size="16">Fresh edge cache hits never invoke the Worker. Protect the cache and the Worker CPU budget on every miss.</text>
+
+  <!-- Browser -->
+  <rect x="50" y="144" width="172" height="152" rx="14" fill="#0f1a30" stroke="#475569" stroke-width="2" filter="url(#shadow)"/>
+  <text x="70" y="178" fill="#94a3b8" font-size="13" font-weight="700" letter-spacing="0.12em">CLIENT</text>
+  <text x="70" y="214" fill="#f8fafc" font-size="25" font-weight="700">Browser</text>
+  <text x="70" y="244" fill="#94a3b8" font-size="13">HTML · RSC · images</text>
+  <text x="70" y="268" fill="#94a3b8" font-size="13">Public: no cookies</text>
+
+  <line x1="224" y1="220" x2="286" y2="220" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Edge -->
+  <rect x="298" y="126" width="300" height="188" rx="14" fill="#12264f" stroke="#60a5fa" stroke-width="2" filter="url(#shadow)"/>
+  <text x="322" y="160" fill="#93c5fd" font-size="13" font-weight="700" letter-spacing="0.12em">CLOUDFLARE EDGE</text>
+  <text x="322" y="198" fill="#f8fafc" font-size="25" font-weight="700">Workers Cache + WAF</text>
+  <text x="322" y="232" fill="#dbeafe" font-size="13">• HIT: return cache, 0 Worker CPU</text>
+  <text x="322" y="258" fill="#dbeafe" font-size="13">• MISS / stale: invoke Worker</text>
+  <text x="322" y="284" fill="#bfdbfe" font-size="13">• WAF / Bot mode blocks probes first</text>
+
+  <!-- HIT return arrow -->
+  <path d="M 430 126 C 430 98 220 98 172 140" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="244" y="107" fill="#6ee7b7" font-size="13" font-weight="600">cache HIT ≠ Worker invocation</text>
+
+  <!-- Miss arrow -->
+  <line x1="598" y1="220" x2="658" y2="220" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="612" y="205" fill="#93c5fd" font-size="12" font-weight="600">MISS</text>
+
+  <!-- Worker -->
+  <rect x="666" y="126" width="352" height="188" rx="14" fill="#231b52" stroke="#a78bfa" stroke-width="2" filter="url(#shadow)"/>
+  <text x="690" y="160" fill="#c4b5fd" font-size="13" font-weight="700" letter-spacing="0.12em">ON CACHE MISS OR REVALIDATION</text>
+  <text x="690" y="198" fill="#f8fafc" font-size="25" font-weight="700">Next.js Worker</text>
+  <text x="690" y="232" fill="#ede9fe" font-size="13">OpenNext (existing apps) or vinext (new)</text>
+  <text x="690" y="258" fill="#ddd6fe" font-size="13">• proxy: auth only on protected paths</text>
+  <text x="690" y="284" fill="#ddd6fe" font-size="13">• static params, RSC, route handlers, ISR</text>
+
+  <!-- Down arrows to resources -->
+  <line x1="752" y1="316" x2="752" y2="360" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowMuted)"/>
+  <line x1="992" y1="316" x2="992" y2="360" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowMuted)"/>
+
+  <!-- Resources row -->
+  <rect x="640" y="370" width="225" height="126" rx="12" fill="#0f1a30" stroke="#475569" stroke-width="2"/>
+  <text x="660" y="400" fill="#93c5fd" font-size="13" font-weight="700" letter-spacing="0.1em">INCREMENTAL CACHE</text>
+  <text x="660" y="430" fill="#f8fafc" font-size="20" font-weight="700">R2 bucket</text>
+  <text x="660" y="456" fill="#94a3b8" font-size="13">incremental-cache/&lt;buildId&gt;/</text>
+  <text x="660" y="478" fill="#94a3b8" font-size="13">prerender + ISR output</text>
+
+  <rect x="885" y="370" width="245" height="126" rx="12" fill="#0f1a30" stroke="#475569" stroke-width="2"/>
+  <text x="905" y="400" fill="#93c5fd" font-size="13" font-weight="700" letter-spacing="0.1em">DATA + MEDIA</text>
+  <text x="905" y="430" fill="#f8fafc" font-size="20" font-weight="700">Hyperdrive → Postgres</text>
+  <text x="905" y="456" fill="#94a3b8" font-size="13">pooled DB per request</text>
+  <text x="905" y="478" fill="#94a3b8" font-size="13">R2 storage · Images binding</text>
+
+  <!-- Build pipeline -->
+  <rect x="60" y="558" width="1080" height="158" rx="16" fill="#0f1a30" stroke="#334155" stroke-width="2" filter="url(#shadow)"/>
+  <text x="86" y="596" fill="#93c5fd" font-size="13" font-weight="700" letter-spacing="0.12em">BUILD &amp; DEPLOY PIPELINE</text>
+  <text x="86" y="632" fill="#f8fafc" font-size="20" font-weight="700">Build with prod env → deploy Worker + assets + R2 cache → prune old generations</text>
+  <text x="86" y="664" fill="#94a3b8" font-size="14">NEXT_PUBLIC_* values are inlined at build time. Runtime secrets stay in Worker secrets, never in the bundle.</text>
+  <text x="86" y="688" fill="#94a3b8" font-size="14">Every deploy writes a new cache prefix; old generations are never deleted automatically and will grow R2 storage.</text>
+</svg>
